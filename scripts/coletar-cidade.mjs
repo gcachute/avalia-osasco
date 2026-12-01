@@ -247,9 +247,16 @@ if (SO.includes("obras")) {
     }
     await sleep(1000);
   }
-  grava("obras-federais.json", { fonte: "Ministério da Gestão, Obrasgov", url: "https://www.gov.br/transferegov/pt-br/obrasgov", completo: vazias >= 2, obras });
-  if (vazias >= 2) rmSync(PROGRESSO, { force: true });
-  console.log(`Obras federais em Osasco: ${obras.length}`);
+  // Leitura incompleta (o serviço parou no meio) não apaga a lista anterior: guarda o progresso e a próxima coleta continua dali.
+  const completo = vazias >= 2;
+  const anterior = existsSync(`${PASTA}/obras-federais.json`) ? JSON.parse(readFileSync(`${PASTA}/obras-federais.json`, "utf8")) : null;
+  if (completo || !anterior?.obras?.length) {
+    grava("obras-federais.json", { fonte: "Ministério da Gestão, Obrasgov", url: "https://www.gov.br/transferegov/pt-br/obrasgov", completo, obras });
+    if (completo) rmSync(PROGRESSO, { force: true });
+    console.log(`Obras federais em Osasco: ${obras.length}`);
+  } else {
+    console.log(`Obras: leitura incompleta (${obras.length} até agora); fica a lista anterior, com ${anterior.obras.length}.`);
+  }
 }
 
 // ---------- Onde fica cada obra (Obrasgov, geometria) ----------
@@ -264,7 +271,10 @@ if (SO.includes("obras") || SO.includes("obrasPontos")) {
     try {
       geo = await (await baixar(`https://api.obrasgov.gestao.gov.br/obrasgov/api/geometria?idUnico=${encodeURIComponent(o.id)}`, { tentativas: 2 })).json();
     } catch {
+      // Sem resposta: a obra fica com o ponto que já tinha.
       console.log(`Obras: sem resposta para a localização de ${o.id}`);
+      o.pontos ??= [];
+      continue;
     }
     o.pontos = (Array.isArray(geo) ? geo : [])
       .map((g) => /POINT \(([-\d.]+) ([-\d.]+)\)/.exec(g.geometriaWkt ?? ""))

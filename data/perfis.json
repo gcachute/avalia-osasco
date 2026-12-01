@@ -1,6 +1,6 @@
 {
  "fonte": "https://www.osasco.sp.leg.br/vereadores",
- "coletadoEm": "2026-10-30T20:43:06.925Z",
+ "coletadoEm": "2026-12-01T19:45:34.350Z",
  "perfis": {
   "alexandre-capriotti": {
    "slug": "alexandre-capriotti",
@@ -45,6 +45,24 @@
     "No dia 19 de setembro de 2024, Capriotti assumiu definitivamente uma vaga no Legislativo osasquense, em função do falecimento da vereadora Ana Paula Rossi. No mesmo ano, foi reeleito para a atual legislatura com 4633 votos."
    ],
    "comissoes": [
+    {
+     "nome": "Comissão de Política Urbana, Meio Ambiente e Defesa dos Direitos do Consumidor de Serviços Públicos Municipais",
+     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/3",
+     "cargo": "Presidente",
+     "tipo": "permanente"
+    },
+    {
+     "nome": "Comissão de Economia e Finanças",
+     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/2",
+     "cargo": "Relator",
+     "tipo": "permanente"
+    },
+    {
+     "nome": "Comissão da Criança, do Adolescente, da Juventude e da Mulher",
+     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/8",
+     "cargo": "Membro",
+     "tipo": "permanente"
+    },
     {
      "nome": "Frente Parlamentar de Proteção e Defesa dos Animais",
      "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/20",
@@ -1258,10 +1276,22 @@
      "tipo": "frente"
     },
     {
+     "nome": "Comissão de Educação, Cultura e Esportes",
+     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/5",
+     "cargo": "Relator",
+     "tipo": "permanente"
+    },
+    {
      "nome": "Frente Parlamentar em Defesa da Adoção e da Convivência Familiar",
      "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/26",
      "cargo": "Membro",
      "tipo": "frente"
+    },
+    {
+     "nome": "Comissão de Constituição e Justiça",
+     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/1",
+     "cargo": "Membro",
+     "tipo": "permanente"
     },
     {
      "nome": "Frente Parlamentar de Relações Internacionais",
@@ -1335,12 +1365,6 @@
      "nome": "Comissão de Política Urbana, Meio Ambiente e Defesa dos Direitos do Consumidor de Serviços Públicos Municipais",
      "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/3",
      "cargo": "Relator",
-     "tipo": "permanente"
-    },
-    {
-     "nome": "Comissão de Saúde e Assistência Social",
-     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/4",
-     "cargo": "Membro",
      "tipo": "permanente"
     },
     {
@@ -1666,18 +1690,6 @@
     "Nas eleições de 2024, Fábio Chirinhan obteve 4477 votos, garantindo sua releição para a legislatura de 2025-2028."
    ],
    "comissoes": [
-    {
-     "nome": "Comissão de Constituição e Justiça",
-     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/1",
-     "cargo": "Membro",
-     "tipo": "permanente"
-    },
-    {
-     "nome": "Comissão de Educação, Cultura e Esportes",
-     "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/5",
-     "cargo": "Membro",
-     "tipo": "permanente"
-    },
     {
      "nome": "Frente Parlamentar do Terceiro Setor",
      "url": "https://www.osasco.sp.leg.br/atividade-legislativa/comissoes/36",

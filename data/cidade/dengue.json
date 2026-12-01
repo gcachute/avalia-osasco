@@ -59,9 +59,9 @@
     "semanas": 53
    },
    "2026": {
-    "notificados": 2653,
-    "estimados": 2680,
-    "semanas": 42
+    "notificados": 2751,
+    "estimados": 2774,
+    "semanas": 47
    }
   },
   "chikungunya": {
@@ -123,7 +123,7 @@
    "2026": {
     "notificados": 9,
     "estimados": 9,
-    "semanas": 42
+    "semanas": 47
    }
   },
   "zika": {
@@ -179,5 +179,5 @@
    }
   }
  },
- "coletadoEm": "2026-11-02"
+ "coletadoEm": "2026-12-01"
 }
