@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-08T00:51:52.575Z",
+ "geradoEm": "2026-12-01T19:40:39.625Z",
  "periodo": {
   "inicio": "2025-02-06",
   "fim": "2026-10-08"
@@ -41833,7 +41833,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:07:31.028Z",
+     "coletadoEm": "2026-12-01T17:21:11.492Z",
      "mandato": false,
      "cidades": [
       {
@@ -42299,7 +42299,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:08:28.691Z",
+     "coletadoEm": "2026-12-01T17:22:11.190Z",
      "mandato": false,
      "cidades": [
       {
@@ -42765,7 +42765,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:09:25.125Z",
+     "coletadoEm": "2026-12-01T17:23:12.129Z",
      "mandato": false,
      "cidades": [
       {
@@ -43231,7 +43231,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:10:18.412Z",
+     "coletadoEm": "2026-12-01T17:24:12.951Z",
      "mandato": false,
      "cidades": [
       {
@@ -43697,7 +43697,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:11:14.099Z",
+     "coletadoEm": "2026-12-01T17:25:09.882Z",
      "mandato": false,
      "cidades": [
       {
@@ -44171,7 +44171,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:12:11.756Z",
+     "coletadoEm": "2026-12-01T17:26:03.528Z",
      "mandato": false,
      "cidades": [
       {
@@ -44637,7 +44637,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:13:10.392Z",
+     "coletadoEm": "2026-12-01T17:26:57.900Z",
      "mandato": false,
      "cidades": [
       {
@@ -45143,7 +45143,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:14:07.499Z",
+     "coletadoEm": "2026-12-01T17:27:52.128Z",
      "mandato": false,
      "cidades": [
       {
@@ -45649,7 +45649,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-11-05T17:14:58.163Z",
+     "coletadoEm": "2026-12-01T17:28:39.603Z",
      "mandato": true,
      "cidades": [
       {
@@ -46153,9 +46153,9 @@
     {
      "ano": 2026,
      "completo": false,
-     "rreoPeriodo": 4,
+     "rreoPeriodo": 5,
      "rgfPeriodo": 2,
-     "coletadoEm": "2026-11-05T17:15:54.604Z",
+     "coletadoEm": "2026-12-01T17:29:37.052Z",
      "mandato": true,
      "cidades": [
       {
@@ -46163,28 +46163,28 @@
        "nome": "Osasco",
        "foco": true,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3534401&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3534401&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3534401&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3534401&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3534401&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
        "indicadores": {
-        "saude": 14.83,
-        "educacao": 22.25,
-        "fundeb": 102.63,
+        "saude": 14.85,
+        "educacao": 28.47,
+        "fundeb": 99.33,
         "pessoal": 42.45,
-        "investimento": 2.572843892103017,
+        "investimento": 2.4404542604340183,
         "primario": {
          "meta": 287457948,
-         "resultado": 189429310.95,
-         "rcl": 5091323206.94,
-         "diferencaRCL": -1.925405892840919
+         "resultado": 204289254.85,
+         "rcl": 5076719126.91,
+         "diferencaRCL": -1.6382370399250654
         }
        },
        "rreo": {
-        "saude": 14.83,
-        "educacao": 22.25,
-        "fundeb": 102.63
+        "saude": 14.85,
+        "educacao": 28.47,
+        "fundeb": 99.33
        },
        "fonteMinimos": {
         "saude": "RREO",
@@ -46217,8 +46217,8 @@
        "nome": "Guarulhos",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3518800&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3518800&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3518800&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3518800&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3518800&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
@@ -46227,12 +46227,12 @@
         "educacao": null,
         "fundeb": null,
         "pessoal": 38.9,
-        "investimento": 3.7654237618863315,
+        "investimento": 3.9170622803280293,
         "primario": {
          "meta": -25716981.4,
-         "resultado": 333709001.73,
-         "rcl": 7000851643.17,
-         "diferencaRCL": 5.134032278496494
+         "resultado": 376057950.56,
+         "rcl": 7114356739.53,
+         "diferencaRCL": 5.647382422188498
         }
        },
        "rreo": {
@@ -46267,8 +46267,8 @@
        "nome": "Campinas",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3509502&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3509502&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3509502&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3509502&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3509502&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
@@ -46277,12 +46277,12 @@
         "educacao": null,
         "fundeb": null,
         "pessoal": 34.32,
-        "investimento": 4.915696916624062,
+        "investimento": 4.744098874668966,
         "primario": {
          "meta": -91171708,
-         "resultado": 458477518.41,
-         "rcl": 9168163475.61,
-         "diferencaRCL": 5.995194434220419
+         "resultado": 527993143.71,
+         "rcl": 9258925131.48,
+         "diferencaRCL": 6.687221712214334
         }
        },
        "rreo": {
@@ -46317,28 +46317,28 @@
        "nome": "São Bernardo do Campo",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3548708&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3548708&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3548708&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3548708&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3548708&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
        "indicadores": {
-        "saude": 23.75,
-        "educacao": 26.5,
-        "fundeb": 82.12,
+        "saude": 23.55,
+        "educacao": 27.02,
+        "fundeb": 80.27,
         "pessoal": 31,
-        "investimento": 8.823427302126818,
+        "investimento": 9.25971356319166,
         "primario": {
          "meta": 609200000,
-         "resultado": 117320388.66,
-         "rcl": 6036156504.9,
-         "diferencaRCL": -8.14888763968768
+         "resultado": 119993431.51,
+         "rcl": 6075250534.14,
+         "diferencaRCL": -8.052450935823853
         }
        },
        "rreo": {
-        "saude": 23.75,
-        "educacao": 26.5,
-        "fundeb": 82.12
+        "saude": 23.55,
+        "educacao": 27.02,
+        "fundeb": 80.27
        },
        "fonteMinimos": {
         "saude": "RREO",
@@ -46371,28 +46371,28 @@
        "nome": "Santo André",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3547809&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3547809&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3547809&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3547809&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3547809&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
        "indicadores": {
-        "saude": 24.11,
-        "educacao": 24.18,
-        "fundeb": 90.65,
+        "saude": 24.35,
+        "educacao": 24.97,
+        "fundeb": 89.43,
         "pessoal": 29.95,
-        "investimento": 9.396404997863169,
+        "investimento": 8.748532476429087,
         "primario": {
          "meta": 216752000,
-         "resultado": 177807581.98,
-         "rcl": 4161754365.49,
-         "diferencaRCL": -0.9357692597846232
+         "resultado": 148304527.23,
+         "rcl": 4174255874.02,
+         "diferencaRCL": -1.6397526849278157
         }
        },
        "rreo": {
-        "saude": 24.11,
-        "educacao": 24.18,
-        "fundeb": 90.65
+        "saude": 24.35,
+        "educacao": 24.97,
+        "fundeb": 89.43
        },
        "fonteMinimos": {
         "saude": "RREO",
@@ -46425,28 +46425,28 @@
        "nome": "São José dos Campos",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3549904&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3549904&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3549904&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3549904&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3549904&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
        "indicadores": {
-        "saude": 26.78,
-        "educacao": 30.67,
-        "fundeb": 81.9,
+        "saude": 25.81,
+        "educacao": 27.48,
+        "fundeb": 83.7,
         "pessoal": 25.41,
-        "investimento": 6.035888525996689,
+        "investimento": 5.66836476464411,
         "primario": {
          "meta": 181176000,
-         "resultado": 366234078.7,
-         "rcl": 4616581512.49,
-         "diferencaRCL": 4.008552176525678
+         "resultado": 374806991.7,
+         "rcl": 4671721161.88,
+         "diferencaRCL": 4.1447463363176995
         }
        },
        "rreo": {
-        "saude": 26.78,
-        "educacao": 30.67,
-        "fundeb": 81.9
+        "saude": 25.81,
+        "educacao": 27.48,
+        "fundeb": 83.7
        },
        "fonteMinimos": {
         "saude": "RREO",
@@ -46479,32 +46479,33 @@
        "nome": "Sorocaba",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3552205&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3552205&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3552205&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3552205&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3552205&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
        "indicadores": {
-        "saude": 24.33,
-        "educacao": 28.65,
-        "fundeb": null,
+        "saude": 23.77,
+        "educacao": 29.09,
+        "fundeb": 96.47,
         "pessoal": 38.38,
-        "investimento": 6.925263429733014,
+        "investimento": 6.517890491530315,
         "primario": {
          "meta": -130060000,
-         "resultado": -10070352.74,
-         "rcl": 4942127922.71,
-         "diferencaRCL": 2.427894403716771
+         "resultado": -5277831.24,
+         "rcl": 4975980217.74,
+         "diferencaRCL": 2.5076902097628073
         }
        },
        "rreo": {
-        "saude": 24.33,
-        "educacao": 28.65,
-        "fundeb": null
+        "saude": 23.77,
+        "educacao": 29.09,
+        "fundeb": 96.47
        },
        "fonteMinimos": {
         "saude": "RREO",
-        "educacao": "RREO"
+        "educacao": "RREO",
+        "fundeb": "RREO"
        },
        "pilares": {
         "A": {
@@ -46532,8 +46533,8 @@
        "nome": "Ribeirão Preto",
        "foco": false,
        "fontes": {
-        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3543402&no_anexo=RREO-Anexo%2014",
-        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=3543402&no_anexo=RREO-Anexo%2001",
+        "rreo14": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3543402&no_anexo=RREO-Anexo%2014",
+        "rreo01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=3543402&no_anexo=RREO-Anexo%2001",
         "rgf01": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=3543402&no_anexo=RGF-Anexo%2001"
        },
        "semDados": false,
@@ -46542,12 +46543,12 @@
         "educacao": null,
         "fundeb": null,
         "pessoal": 44.48,
-        "investimento": 2.0356878546620405,
+        "investimento": 2.094599700557102,
         "primario": {
          "meta": 70000000,
-         "resultado": 243010629.89,
-         "rcl": 4565673745.38,
-         "diferencaRCL": 3.789377856117495
+         "resultado": 230649171.27,
+         "rcl": 4586179025.05,
+         "diferencaRCL": 3.5028979547576333
         }
        },
        "rreo": {
@@ -50218,7 +50219,7 @@
   "despesas": {
    "fonte": "TCE-SP, Portal da Transparência Municipal (dados do sistema AUDESP)",
    "url": "https://transparencia.tce.sp.gov.br/",
-   "coletadoEm": "2026-11-05",
+   "coletadoEm": "2026-12-01",
    "anos": {
     "2017": {
      "pago": 41002832.78,
@@ -50563,40 +50564,40 @@
      ]
     },
     "2026": {
-     "pago": 84492349.06,
-     "meses": 9,
+     "pago": 95799164.83,
+     "meses": 10,
      "maioresFornecedores": [
       {
        "nome": "CAMARA MUNICIPAL DE OSASCO",
-       "pago": 52043697.43
+       "pago": 57644240.31
       },
       {
        "nome": "TETO CONSTRUTORA S A",
-       "pago": 7094005.8
+       "pago": 9162680.97
       },
       {
        "nome": "INSTITUTO NACIONAL DA SEGURIDADE SOCIAL",
-       "pago": 4576717.88
+       "pago": 5152310.51
       },
       {
        "nome": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S A",
-       "pago": 4191377.38
+       "pago": 4777522.38
       },
       {
        "nome": "IPMO INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE OSASCO",
-       "pago": 2501739.85
+       "pago": 2817551.36
       },
       {
        "nome": "BRASIL COMPANY NEGOCIOS EMPRESARIAIS LTDA",
-       "pago": 1995446.84
+       "pago": 2257816.24
       },
       {
        "nome": "RED PROG AGENCIA DE PUBLICIDADE LTDA",
-       "pago": 1613101.13
+       "pago": 1834779.98
       },
       {
        "nome": "MOVIMENTO EMPRESA JORNALISTICA E EDITORA LTDA",
-       "pago": 1301879.5
+       "pago": 1501143.3
       }
      ]
     }

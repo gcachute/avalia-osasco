@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-11-05",
+ "coletadoEm": "2026-12-01",
  "fonte": "SICONFI, Relatório Resumido da Execução Orçamentária (Anexo 3)",
  "url": "https://siconfi.tesouro.gov.br/siconfi/pages/public/consulta_finbra_rreo/finbra_rreo_list.jsf",
  "anos": {
@@ -4659,10 +4659,8 @@
    }
   },
   "2026": {
-   "periodo": 4,
+   "periodo": 5,
    "meses": [
-    "2025-09",
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -4672,14 +4670,14 @@
     "2026-05",
     "2026-06",
     "2026-07",
-    "2026-08"
+    "2026-08",
+    "2026-09",
+    "2026-10"
    ],
    "linhas": {
     "ReceitasCorrentesLiquidasExcetoTransferenciasEFUNDEB": {
      "conta": "RECEITAS CORRENTES (I)",
      "meses": [
-      447875012.93,
-      441847622,
       406215209.64,
       510271764.03,
       516127076.73,
@@ -4689,16 +4687,16 @@
       462539871.73,
       481460859.12,
       469816945.36,
-      446303214.9
+      446303214.9,
+      457409367.32,
+      428616039.12
      ],
-     "total": 5604482341.61,
+     "total": 5600785113.12,
      "previsao": 5659833731
     },
     "ReceitaTributariaLiquidaExcetoTransferenciasEFUNDEB": {
      "conta": "Impostos, Taxas e Contribuições de Melhoria",
      "meses": [
-      245964620.77,
-      280411867.38,
       236808796.99,
       243139288.97,
       265118825.95,
@@ -4708,16 +4706,16 @@
       259940299.07,
       261069850.37,
       271093971.11,
-      255620641.83
+      255620641.83,
+      263727365.93,
+      258084295.78
      ],
-     "total": 3152822861.76,
+     "total": 3148258035.32,
      "previsao": 3351368000
     },
     "IPTULiquidoExcetoTransferenciasEFUNDEB": {
      "conta": "IPTU",
      "meses": [
-      39305320.33,
-      41212438.77,
       29804906.68,
       15138237.48,
       43429537.82,
@@ -4727,16 +4725,16 @@
       41339594.01,
       41939809.07,
       40725015.33,
-      38631934.99
+      38631934.99,
+      40391204.09,
+      37150516.55
      ],
-     "total": 536737802.33,
+     "total": 533761763.87,
      "previsao": 598548000
     },
     "ISSLiquidoExcetoTransferenciasEFUNDEB": {
      "conta": "ISS",
      "meses": [
-      167830146.76,
-      169978593.1,
       167053265.33,
       170131288.48,
       185489127.12,
@@ -4746,16 +4744,16 @@
       172525297.85,
       171032664.04,
       178927491.31,
-      174930244.33
+      174930244.33,
+      179826423.79,
+      181050785.08
      ],
-     "total": 2060928142.49,
+     "total": 2083996611.5,
      "previsao": 2165144000
     },
     "ITBILiquidoExcetoTransferenciasEFUNDEB": {
      "conta": "ITBI",
      "meses": [
-      8805259.82,
-      8704789.18,
       9471711.13,
       10708418.4,
       6498536.77,
@@ -4765,16 +4763,16 @@
       6215005.24,
       9106144.07,
       8283215.24,
-      7303284.48
+      7303284.48,
+      7608890.73,
+      8609183.66
      ],
-     "total": 98476497.15,
+     "total": 97184522.54,
      "previsao": 108720000
     },
     "IRRFLiquidoExcetoTransferenciasEFUNDEB": {
      "conta": "IRRF",
      "meses": [
-      19985504.05,
-      50817802.89,
       23573560.5,
       42116180.21,
       23122889.48,
@@ -4784,16 +4782,16 @@
       29927870.85,
       24285479.46,
       26979701.97,
-      25587239.14
+      25587239.14,
+      25812692.07,
+      21482907.49
      ],
-     "total": 327888781.82,
+     "total": 304381074.44,
      "previsao": 343176000
     },
     "OutrasReceitasTributarias": {
      "conta": "Outros Impostos, Taxas e Contribuições de Melhoria",
      "meses": [
-      10038389.81,
-      9698243.44,
       6905353.35,
       5045164.4,
       6578734.76,
@@ -4803,16 +4801,16 @@
       9932531.12,
       14705753.73,
       16178547.26,
-      9167938.89
+      9167938.89,
+      10088155.25,
+      9790903
      ],
-     "total": 128791637.97,
+     "total": 128934062.97,
      "previsao": 135780000
     },
     "RREO3ReceitaDeContribuicoes": {
      "conta": "Contribuições",
      "meses": [
-      17755046.1,
-      12403333.12,
       16091618.17,
       28556337.33,
       16248157.26,
@@ -4822,16 +4820,16 @@
       16890866.78,
       17780533.08,
       17564383.51,
-      18256176.88
+      18256176.88,
+      18996308.1,
+      16668916.21
      ],
-     "total": 211475941.79,
+     "total": 216982786.88,
      "previsao": 184086000
     },
     "RREO3ReceitaPatrimonial": {
      "conta": "Receita Patrimonial",
      "meses": [
-      11675328.6,
-      11219152.28,
       13603034.38,
       28114255.3,
       11215024.27,
@@ -4841,16 +4839,16 @@
       15428196.52,
       12129763.39,
       13238064.55,
-      25178842.7
+      25178842.7,
+      11182407.55,
+      11004919.7
      ],
-     "total": 182612354.22,
+     "total": 181905200.59,
      "previsao": 117300904
     },
     "RendimentosDeAplicacaoFinanceira": {
      "conta": "Rendimentos de Aplicação Financeira",
      "meses": [
-      11651170.99,
-      11162293.99,
       13560660.38,
       10910819.78,
       11179196.57,
@@ -4860,16 +4858,16 @@
       15401276.88,
       12094316.43,
       13203557.82,
-      25164874.65
+      25164874.65,
+      11151196.37,
+      10903855.67
      ],
-     "total": 164988739.69,
+     "total": 164230326.75,
      "previsao": 104410264
     },
     "OutrasReceitasPatrimoniais": {
      "conta": "Outras Receitas Patrimoniais",
      "meses": [
-      24157.61,
-      56858.29,
       42374,
       17203435.52,
       35827.7,
@@ -4879,16 +4877,16 @@
       26919.64,
       35446.96,
       34506.73,
-      13968.05
+      13968.05,
+      31211.18,
+      101064.03
      ],
-     "total": 17623614.53,
+     "total": 17674873.84,
      "previsao": 12890640
     },
     "RREO3ReceitaDeServicos": {
      "conta": "Receita de Serviços",
      "meses": [
-      931044.22,
-      1055510.83,
       869950.99,
       1210724.68,
       1118864.77,
@@ -4898,16 +4896,16 @@
       820276.32,
       861037.73,
       865263.59,
-      821462.01
+      821462.01,
+      847511.97,
+      854479.77
      ],
-     "total": 11142187.78,
+     "total": 10857624.47,
      "previsao": 16646527
     },
     "RREO3TransferenciasCorrentes": {
      "conta": "Transferências Correntes",
      "meses": [
-      167390485.94,
-      132569802.64,
       133691237.73,
       197092973.04,
       211377865.47,
@@ -4917,16 +4915,16 @@
       164294097.33,
       179400132.4,
       160656399.64,
-      138560234.75
+      138560234.75,
+      156197570.87,
+      134443626.68
      ],
-     "total": 1960994370.16,
+     "total": 1951675279.13,
      "previsao": 1912372000
     },
     "RREO3CotaParteDoFPM": {
      "conta": "Cota-Parte do FPM",
      "meses": [
-      14050879.74,
-      9423431.52,
       12809644.84,
       20628301.36,
       13088375.48,
@@ -4936,16 +4934,16 @@
       14200592.54,
       14961621.68,
       15910322.5,
-      12626564.02
+      12626564.02,
+      16690857.14,
+      10270476.4
      ],
-     "total": 165853800.45,
+     "total": 169340822.73,
      "previsao": 182284000
     },
     "RREO3CotaParteDoICMS": {
      "conta": "Cota-Parte do ICMS",
      "meses": [
-      61389771.06,
-      50588519.01,
       46607995.68,
       73066705.07,
       51584693.01,
@@ -4955,16 +4953,16 @@
       52349210.13,
       65087272.35,
       52896408,
-      56742210.92
+      56742210.92,
+      64244507.63,
+      55539837.07
      ],
-     "total": 669832600.34,
+     "total": 677638654.97,
      "previsao": 654420000
     },
     "RREO3CotaParteDoIPVA": {
      "conta": "Cota-Parte do IPVA",
      "meses": [
-      7656902.99,
-      7222916.54,
       5108632.62,
       7012189.55,
       75195903.9,
@@ -4974,16 +4972,16 @@
       20170186.61,
       7226102.19,
       8056388.91,
-      8689664.01
+      8689664.01,
+      9152402.13,
+      7737712.38
      ],
-     "total": 234292417.05,
+     "total": 236302712.03,
      "previsao": 250900000
     },
     "RREO3CotaParteDoITR": {
      "conta": "Cota-Parte do ITR",
      "meses": [
-      null,
-      203.19,
       null,
       null,
       null,
@@ -4993,16 +4991,16 @@
       null,
       null,
       null,
-      null
+      null,
+      null,
+      267.66
      ],
-     "total": 60738.03,
+     "total": 60802.5,
      "previsao": null
     },
     "RREO3TransferenciasDaLC611989": {
      "conta": "Transferências da LC nº 61/1989",
      "meses": [
-      423137.72,
-      421569.74,
       387980.51,
       445667.16,
       417175.32,
@@ -5012,16 +5010,16 @@
       357340.55,
       561787.97,
       526144.32,
-      489957.74
+      489957.74,
+      387181.91,
+      475545.19
      ],
-     "total": 5169692.61,
+     "total": 5187712.25,
      "previsao": 5904000
     },
     "RREO3TransferenciasDoFUNDEB": {
      "conta": "Transferências do FUNDEB",
      "meses": [
-      46810764.93,
-      39938277.5,
       37918277.54,
       61765058,
       52943981.68,
@@ -5031,16 +5029,16 @@
       42208494.08,
       48106125.23,
       37939089.27,
-      41752580.75
+      41752580.75,
+      45924640.46,
+      41260928.03
      ],
-     "total": 542732989.48,
+     "total": 543169515.54,
      "previsao": 589260000
     },
     "RREO3OutrasTransferenciasCorrentes": {
      "conta": "Outras Transferências Correntes",
      "meses": [
-      37059029.5,
-      24974885.14,
       30858706.54,
       34175051.9,
       18147736.08,
@@ -5050,16 +5048,16 @@
       35008273.42,
       43457222.98,
       45328046.64,
-      18259257.31
+      18259257.31,
+      19797981.6,
+      19158859.95
      ],
-     "total": 343052132.2,
+     "total": 319975059.11,
      "previsao": 229604000
     },
     "RREO3OutrasReceitasCorrentes": {
      "conta": "Outras Receitas Correntes",
      "meses": [
-      4158487.3,
-      4187955.75,
       5150571.38,
       12158184.71,
       11048339.01,
@@ -5069,16 +5067,16 @@
       5166135.71,
       10219542.15,
       6398862.96,
-      7865856.73
+      7865856.73,
+      6458202.9,
+      7559800.98
      ],
-     "total": 85434625.9,
+     "total": 91106186.73,
      "previsao": 78060300
     },
     "DeducoesDaReceitaCorrenteLiquida": {
      "conta": "DEDUÇÕES (II)",
      "meses": [
-      35789635.36,
-      30173928.83,
       36613199.63,
       57703663.64,
       51378313.35,
@@ -5088,16 +5086,16 @@
       41939191.62,
       39878335.06,
       38334182.47,
-      53156558.74
+      53156558.74,
+      39279521.98,
+      37590893.75
      ],
-     "total": 513159134.67,
+     "total": 524065986.21,
      "previsao": 421060240
     },
     "ContribuicaoDoServidorParaOPlanoDePrevidencia": {
      "conta": "Contrib. do Servidor para o Plano de Previdência",
      "meses": [
-      13328388.19,
-      10276816.27,
       12958615.07,
       25564371.4,
       13016331.17,
@@ -5107,16 +5105,16 @@
       13617356.34,
       14343179.46,
       14290869.01,
-      14840725.57
+      14840725.57,
+      14457553.28,
+      14386865.05
      ],
-     "total": 172211566.14,
+     "total": 177450780.01,
      "previsao": 141606000
     },
     "CompensacaoFinanceiraEntreRegimesPrevidencia": {
      "conta": "Compensações Financ. entre Regimes Previdência",
      "meses": [
-      535796.67,
-      null,
       1637702.1,
       6692483.93,
       3663533.66,
@@ -5126,16 +5124,16 @@
       468301.82,
       821508.55,
       1592337.02,
-      1776611.03
+      1776611.03,
+      659475.16,
+      1004802.99
      ],
-     "total": 21600577.34,
+     "total": 22729058.82,
      "previsao": 3600000
     },
     "RendimentosDeAplicacoesDeRecursosPrevidenciarios": {
      "conta": "Rendimentos de Aplicações de Recursos Previdenciários",
      "meses": [
-      6239595.04,
-      6363926.83,
       9032419.07,
       6448955.51,
       6638689.21,
@@ -5145,16 +5143,16 @@
       10436177.11,
       7142664.11,
       8270611.27,
-      20828607.74
+      20828607.74,
+      7384884.8,
+      7394457.99
      ],
-     "total": 107836142.03,
+     "total": 110011962.95,
      "previsao": 57152640
     },
     "DeducaoDeReceitaParaFormacaoDoFUNDEB": {
      "conta": "Dedução de Receita para Formação do FUNDEB",
      "meses": [
-      15685855.46,
-      13533185.73,
       12984463.39,
       18997852.8,
       28059759.31,
@@ -5164,16 +5162,16 @@
       17417356.35,
       17570982.94,
       14180365.17,
-      15710614.4
+      15710614.4,
+      16777608.74,
+      14804767.72
      ],
-     "total": 211510849.16,
+     "total": 213874184.43,
      "previsao": 218701600
     },
     "RREO3ReceitaCorrenteLiquida": {
      "conta": "RECEITA CORRENTE LÍQUIDA (III) = (I - II)",
      "meses": [
-      412085377.57,
-      411673693.17,
       369602010.01,
       452568100.39,
       464748763.38,
@@ -5183,16 +5181,16 @@
       420600680.11,
       441582524.06,
       431482762.89,
-      393146656.16
+      393146656.16,
+      418129845.34,
+      391025145.37
      ],
-     "total": 5091323206.94,
+     "total": 5076719126.91,
      "previsao": 5238773491
     },
     "RREO3TransferenciasObrigatoriasDaUniaoRelativasAsEmendasIndividuais": {
      "conta": "( - ) Transferências obrigatórias da União relativas às emendas individuais (art. 166-A, § 1º, da CF) (IV)",
      "meses": [
-      21780000,
-      1000000,
       12300000,
       null,
       null,
@@ -5202,16 +5200,16 @@
       13513001,
       1000000,
       null,
+      null,
+      null,
       null
      ],
-     "total": 49593001,
+     "total": 26813001,
      "previsao": null
     },
     "RREO3ReceitaCorrenteLiquidaAjustadaParaCalculoDosLimitesDeEndividamento": {
      "conta": "RECEITA CORRENTE LÍQUIDA AJUSTADA PARA CÁLCULO DOS LIMITES DE ENDIVIDAMENTO (V) = (III - IV)",
      "meses": [
-      390305377.57,
-      410673693.17,
       357302010.01,
       452568100.39,
       464748763.38,
@@ -5221,16 +5219,16 @@
       407087679.11,
       440582524.06,
       431482762.89,
-      393146656.16
+      393146656.16,
+      418129845.34,
+      391025145.37
      ],
-     "total": 5041730205.94,
+     "total": 5049906125.91,
      "previsao": 5238773491
     },
     "RREO3TransferenciasObrigatoriasDaUniaoRelativasAsEmendasDeBancada": {
      "conta": "( - ) Transferências obrigatórias da União relativas às emendas de bancada (art. 166, § 16, da CF) (VI)",
      "meses": [
-      null,
-      null,
       4000000,
       null,
       null,
@@ -5238,6 +5236,8 @@
       null,
       null,
       2720000,
+      null,
+      null,
       null,
       null,
       null
@@ -5248,8 +5248,6 @@
     "RREO3TransferenciasDaUniaoRelativasARemuneracaoDosAgentesComunitariosDeSaude": {
      "conta": "( - ) Transferências da União relativas  a remuneração dos agentes comunitários de saúde e de combate às endemias (CF, art. 198, §11) (VII)",
      "meses": [
-      1320660,
-      1323696,
       1323696,
       2647392,
       1413512,
@@ -5259,16 +5257,16 @@
       1403786,
       1403786,
       1403786,
+      1403786,
+      1403786,
       1403786
      ],
-     "total": 17855458,
+     "total": 18018674,
      "previsao": 14568000
     },
     "RREO3ReceitaCorrenteLiquidaAjustadaParaCalculoDosLimitesDaDespesaComPessoal": {
      "conta": "RECEITA CORRENTE LÍQUIDA AJUSTADA PARA CÁLCULO DOS LIMITES DA DESPESA COM PESSOAL (IX) = (V - VI - VII - VIII)",
      "meses": [
-      388984717.57,
-      409349997.17,
       351978314.01,
       449920708.39,
       463335251.38,
@@ -5278,17 +5276,17 @@
       402963893.11,
       439178738.06,
       430078976.89,
-      391742870.16
+      391742870.16,
+      416726059.34,
+      389621359.37
      ],
-     "total": 5017154747.94,
+     "total": 5025167451.91,
      "previsao": 5224205491
     }
    },
    "anoAnterior": {
-    "periodo": 4,
+    "periodo": 5,
     "meses": [
-     "2024-09",
-     "2024-10",
      "2024-11",
      "2024-12",
      "2025-01",
@@ -5298,14 +5296,14 @@
      "2025-05",
      "2025-06",
      "2025-07",
-     "2025-08"
+     "2025-08",
+     "2025-09",
+     "2025-10"
     ],
     "linhas": {
      "ReceitasCorrentesLiquidasExcetoTransferenciasEFUNDEB": {
       "conta": "RECEITAS CORRENTES (I)",
       "meses": [
-       361719276.78,
-       420741090.37,
        408338200.64,
        524640017.81,
        460205171.44,
@@ -5315,16 +5313,16 @@
        395686343.42,
        430247924.26,
        460914596.8,
-       471182498.81
+       471182498.81,
+       447875012.93,
+       441847622
       ],
-      "total": 5290465370.14,
+      "total": 5397727637.92,
       "previsao": 5135147093
      },
      "ReceitaTributariaLiquidaExcetoTransferenciasEFUNDEB": {
       "conta": "Impostos, Taxas e Contribuições de Melhoria",
       "meses": [
-       233615256.79,
-       236248809.5,
        226744326.28,
        274706477.54,
        229174415.58,
@@ -5334,16 +5332,16 @@
        216816450.92,
        250889552.74,
        246275328.9,
-       247866135.3
+       247866135.3,
+       245964620.77,
+       280411867.38
       ],
-      "total": 2932899447.54,
+      "total": 2989411869.4,
       "previsao": 2995665518.4
      },
      "IPTULiquidoExcetoTransferenciasEFUNDEB": {
       "conta": "IPTU",
       "meses": [
-       35262925.87,
-       33900390.22,
        31965914.58,
        35228284.07,
        38451737.35,
@@ -5353,16 +5351,16 @@
        40241423.35,
        38994122.24,
        41457329.03,
-       38259475.37
+       38259475.37,
+       39305320.33,
+       41212438.77
       ],
-      "total": 535139951.57,
+      "total": 546494394.58,
       "previsao": 534093600
      },
      "ISSLiquidoExcetoTransferenciasEFUNDEB": {
       "conta": "ISS",
       "meses": [
-       159550056.86,
-       160723631.32,
        158846809.69,
        179692506.22,
        168175226.3,
@@ -5372,16 +5370,16 @@
        154626162.66,
        156482216.94,
        160770141.29,
-       172365705.34
+       172365705.34,
+       167830146.76,
+       169978593.1
       ],
-      "total": 1926138069.64,
+      "total": 1943673121.32,
       "previsao": 1970818757.1
      },
      "ITBILiquidoExcetoTransferenciasEFUNDEB": {
       "conta": "ITBI",
       "meses": [
-       8094133.4,
-       7820442.33,
        6759453.74,
        12706912.01,
        5027634.26,
@@ -5391,16 +5389,16 @@
        8111635.82,
        7758177.15,
        7795320.04,
-       7334244.03
+       7334244.03,
+       8805259.82,
+       8704789.18
       ],
-      "total": 89114857.23,
+      "total": 90710330.5,
       "previsao": 103023480
      },
      "IRRFLiquidoExcetoTransferenciasEFUNDEB": {
       "conta": "IRRF",
       "meses": [
-       21682735.65,
-       24580214.19,
        21340277.93,
        39319672.75,
        12672851.97,
@@ -5410,16 +5408,16 @@
        5392764.11,
        34289366.11,
        21034885.43,
-       19703538.33
+       19703538.33,
+       19985504.05,
+       50817802.89
       ],
-      "total": 257548005.17,
+      "total": 282088362.27,
       "previsao": 259490001.3
      },
      "OutrasReceitasTributarias": {
       "conta": "Outros Impostos, Taxas e Contribuições de Melhoria",
       "meses": [
-       9025405.01,
-       9224131.44,
        7831870.34,
        7759102.49,
        4846965.7,
@@ -5429,16 +5427,16 @@
        8444464.98,
        13365670.3,
        15217653.11,
-       10203172.23
+       10203172.23,
+       10038389.81,
+       9698243.44
       ],
-      "total": 124958563.93,
+      "total": 126445660.73,
       "previsao": 128239680
      },
      "RREO3ReceitaDeContribuicoes": {
       "conta": "Contribuições",
       "meses": [
-       14913939.39,
-       14860778.21,
        14927064.87,
        37610655.85,
        3825968.47,
@@ -5448,16 +5446,16 @@
        15367209.83,
        16062999.11,
        15776673.21,
-       16199130.18
+       16199130.18,
+       17755046.1,
+       12403333.12
       ],
-      "total": 190622360.24,
+      "total": 191006021.86,
       "previsao": 173080920
      },
      "RREO3ReceitaPatrimonial": {
       "conta": "Receita Patrimonial",
       "meses": [
-       8959825.38,
-       9014441.78,
        10804794.96,
        23623889.54,
        9311149.9,
@@ -5467,16 +5465,16 @@
        14032343.89,
        10963885.67,
        12023164.99,
-       22573388.01
+       22573388.01,
+       11675328.6,
+       11219152.28
       ],
-      "total": 165962021.6,
+      "total": 170882235.32,
       "previsao": 87346081.6
      },
      "RendimentosDeAplicacaoFinanceira": {
       "conta": "Rendimentos de Aplicação Financeira",
       "meses": [
-       8680996.34,
-       8983300.19,
        10783064.88,
        7082720.01,
        9292361.27,
@@ -5486,16 +5484,16 @@
        13995068.59,
        10919450.3,
        11973843.86,
-       22552053.69
+       22552053.69,
+       11651170.99,
+       11162293.99
       ],
-      "total": 142475057.46,
+      "total": 147624225.91,
       "previsao": 73248235.6
      },
      "OutrasReceitasPatrimoniais": {
       "conta": "Outras Receitas Patrimoniais",
       "meses": [
-       278829.04,
-       31141.59,
        21730.08,
        16541169.53,
        18788.63,
@@ -5505,16 +5503,16 @@
        37275.3,
        44435.37,
        49321.13,
-       21334.32
+       21334.32,
+       24157.61,
+       56858.29
       ],
-      "total": 23486964.14,
+      "total": 23258009.41,
       "previsao": 14097846
      },
      "RREO3ReceitaDeServicos": {
       "conta": "Receita de Serviços",
       "meses": [
-       993747.43,
-       1044878.86,
        231561.34,
        2250612.99,
        1150040.69,
@@ -5524,16 +5522,16 @@
        1041917.77,
        880301.56,
        972678.78,
-       875302.21
+       875302.21,
+       931044.22,
+       1055510.83
       ],
-      "total": 12289966.37,
+      "total": 12237895.13,
       "previsao": 17658141
      },
      "RREO3TransferenciasCorrentes": {
       "conta": "Transferências Correntes",
       "meses": [
-       99240446.74,
-       152829237.45,
        151655771.48,
        174113127.42,
        212441518.81,
@@ -5543,16 +5541,16 @@
        143787780.36,
        142852613.42,
        180047991.47,
-       179825425.3
+       179825425.3,
+       167390485.94,
+       132569802.64
       ],
-      "total": 1895466814.77,
+      "total": 1943357419.16,
       "previsao": 1803931612
      },
      "RREO3CotaParteDoFPM": {
       "conta": "Cota-Parte do FPM",
       "meses": [
-       10817695.84,
-       9048833.77,
        11582920.43,
        18686286.64,
        11619056.35,
@@ -5562,16 +5560,16 @@
        13309676.61,
        13670866.55,
        14368935.6,
-       11072060.46
+       11072060.46,
+       14050879.74,
+       9423431.52
       ],
-      "total": 150469149.55,
+      "total": 154076931.2,
       "previsao": 155954073.95
      },
      "RREO3CotaParteDoICMS": {
       "conta": "Cota-Parte do ICMS",
       "meses": [
-       35111932.6,
-       69323612.32,
        49277997.32,
        61324912,
        46253146.77,
@@ -5581,16 +5579,16 @@
        50203089.37,
        38054018.39,
        68901560.79,
-       50840989.03
+       50840989.03,
+       61389771.06,
+       50588519.01
       ],
-      "total": 623158602.37,
+      "total": 630701347.52,
       "previsao": 606220000
      },
      "RREO3CotaParteDoIPVA": {
       "conta": "Cota-Parte do IPVA",
       "meses": [
-       6997485.04,
-       6626807.48,
        5033946.3,
        6041396.36,
        68846828.76,
@@ -5600,16 +5598,16 @@
        19590953.89,
        6276765.61,
        7380425.02,
-       7751132.28
+       7751132.28,
+       7656902.99,
+       7222916.54
       ],
-      "total": 212960586.7,
+      "total": 214216113.71,
       "previsao": 227520000
      },
      "RREO3CotaParteDoITR": {
       "conta": "Cota-Parte do ITR",
       "meses": [
-       287.44,
-       113.79,
        498.8,
        135.25,
        96.4,
@@ -5619,16 +5617,16 @@
        null,
        null,
        null,
-       null
+       null,
+       null,
+       203.19
       ],
-      "total": 1228.83,
+      "total": 1030.79,
       "previsao": 45926.05
      },
      "RREO3TransferenciasDaLC611989": {
       "conta": "Transferências da LC nº 61/1989",
       "meses": [
-       373502.09,
-       522662.01,
        375031.29,
        515005.52,
        292230.85,
@@ -5638,16 +5636,16 @@
        330808.53,
        425869.53,
        393437.51,
-       347556.46
+       347556.46,
+       423137.72,
+       421569.74
       ],
-      "total": 4723703.55,
+      "total": 4672246.91,
       "previsao": 4900000
      },
      "RREO3TransferenciasDoFUNDEB": {
       "conta": "Transferências do FUNDEB",
       "meses": [
-       29473514.42,
-       54328541.59,
        41408712.74,
        50935452.42,
        53927564.3,
@@ -5657,16 +5655,16 @@
        43255927.21,
        32681067.49,
        51098976.56,
-       40079824.6
+       40079824.6,
+       46810764.93,
+       39938277.5
       ],
-      "total": 534576576.22,
+      "total": 537523562.64,
       "previsao": 515966760
      },
      "RREO3OutrasTransferenciasCorrentes": {
       "conta": "Outras Transferências Correntes",
       "meses": [
-       16466029.31,
-       12978666.49,
        43976664.6,
        36609939.23,
        31502595.38,
@@ -5676,16 +5674,16 @@
        17097324.75,
        51744025.85,
        37904655.99,
-       69733862.47
+       69733862.47,
+       37059029.5,
+       24974885.14
       ],
-      "total": 369576967.55,
+      "total": 402166186.39,
       "previsao": 293324852
      },
      "RREO3OutrasReceitasCorrentes": {
       "conta": "Outras Receitas Correntes",
       "meses": [
-       3996061.05,
-       6742944.57,
        3974681.71,
        12335254.47,
        4302077.99,
@@ -5695,16 +5693,16 @@
        4640640.65,
        8598571.76,
        5818759.45,
-       3843117.81
+       3843117.81,
+       4158487.3,
+       4187955.75
       ],
-      "total": 93224759.62,
+      "total": 90832197.05,
       "previsao": 57464820
      },
      "DeducoesDaReceitaCorrenteLiquida": {
       "conta": "DEDUÇÕES (II)",
       "meses": [
-       26599594.93,
-       33706719.42,
        32608546.03,
        56148190.72,
        31034877.1,
@@ -5714,16 +5712,16 @@
        39478366.48,
        35429622.84,
        38601511.8,
-       45484707.01
+       45484707.01,
+       35789635.36,
+       30173928.83
       ],
-      "total": 460100285.3,
+      "total": 465757535.14,
       "previsao": 394229760
      },
      "ContribuicaoDoServidorParaOPlanoDePrevidencia": {
       "conta": "Contrib. do Servidor para o Plano de Previdência",
       "meses": [
-       11975740.73,
-       12019387.55,
        11750219.69,
        34593900.86,
        746228.71,
@@ -5733,16 +5731,16 @@
        12107686.97,
        12675261.14,
        12808976.44,
-       12954148.74
+       12954148.74,
+       13328388.19,
+       10276816.27
       ],
-      "total": 152898990.62,
+      "total": 152509066.8,
       "previsao": 132750600
      },
      "CompensacaoFinanceiraEntreRegimesPrevidencia": {
       "conta": "Compensações Financ. entre Regimes Previdência",
       "meses": [
-       334801.38,
-       311642.43,
        314440.3,
        2058209.8,
        378205.93,
@@ -5752,16 +5750,16 @@
        1595936.37,
        5953976.24,
        2427519.97,
-       360792.59
+       360792.59,
+       535796.67,
+       null
       ],
-      "total": 27584025.46,
+      "total": 27473378.32,
       "previsao": 10549660
      },
      "RendimentosDeAplicacoesDeRecursosPrevidenciarios": {
       "conta": "Rendimentos de Aplicações de Recursos Previdenciários",
       "meses": [
-       4092850.17,
-       4270185.44,
        7289020.27,
        3314522.68,
        4505903.01,
@@ -5771,16 +5769,16 @@
        9082332.1,
        5112232.26,
        6349494.96,
-       18166162.98
+       18166162.98,
+       6239595.04,
+       6363926.83
       ],
-      "total": 84120343.79,
+      "total": 88360830.05,
       "previsao": 52001500
      },
      "DeducaoDeReceitaParaFormacaoDoFUNDEB": {
       "conta": "Dedução de Receita para Formação do FUNDEB",
       "meses": [
-       10196202.65,
-       17105504,
        13254865.77,
        16181557.38,
        25404539.45,
@@ -5790,16 +5788,16 @@
        16692411.04,
        11688153.2,
        17015520.43,
-       14003602.7
+       14003602.7,
+       15685855.46,
+       13533185.73
       ],
-      "total": 195496925.43,
+      "total": 197414259.97,
       "previsao": 198928000
      },
      "RREO3ReceitaCorrenteLiquida": {
       "conta": "RECEITA CORRENTE LÍQUIDA (III) = (I - II)",
       "meses": [
-       335119681.85,
-       387034370.95,
        375729654.61,
        468491827.09,
        429170294.34,
@@ -5809,16 +5807,16 @@
        356207976.94,
        394818301.42,
        422313085,
-       425697791.8
+       425697791.8,
+       412085377.57,
+       411673693.17
       ],
-      "total": 4830365084.84,
+      "total": 4931970102.78,
       "previsao": 4740917333
      },
      "RREO3TransferenciasObrigatoriasDaUniaoRelativasAsEmendasIndividuais": {
       "conta": "( - ) Transferências obrigatórias da União relativas às emendas individuais (art. 166-A, § 1º, da CF) (IV)",
       "meses": [
-       null,
-       null,
        null,
        3020731.79,
        null,
@@ -5828,16 +5826,16 @@
        null,
        null,
        13200000,
-       52869858
+       52869858,
+       18460805,
+       1000000
       ],
-      "total": 74023811.79,
+      "total": 93484616.79,
       "previsao": 67023894
      },
      "RREO3ReceitaCorrenteLiquidaAjustadaParaCalculoDosLimitesDeEndividamento": {
       "conta": "RECEITA CORRENTE LÍQUIDA AJUSTADA PARA CÁLCULO DOS LIMITES DE ENDIVIDAMENTO (V) = (III - IV)",
       "meses": [
-       335119681.85,
-       387034370.95,
        375729654.61,
        465471095.3,
        429170294.34,
@@ -5847,16 +5845,16 @@
        356207976.94,
        394818301.42,
        409113085,
-       372827933.8
+       372827933.8,
+       393624572.57,
+       410673693.17
       ],
-      "total": 4756341273.05,
+      "total": 4838485485.99,
       "previsao": 4673893439
      },
      "RREO3TransferenciasDaUniaoRelativasARemuneracaoDosAgentesComunitariosDeSaude": {
       "conta": "( - ) Transferências da União relativas  a remuneração dos agentes comunitários de saúde e de combate às endemias (CF, art. 198, §11) (VII)",
       "meses": [
-       1236912,
-       1234088,
        1236912,
        2462528,
        1320660,
@@ -5866,16 +5864,16 @@
        1320660,
        1320660,
        1320660,
-       1320660
+       1320660,
+       1320660,
+       1323696
       ],
-      "total": 16735720,
+      "total": 16909076,
       "previsao": 8322000
      },
      "RREO3ReceitaCorrenteLiquidaAjustadaParaCalculoDosLimitesDaDespesaComPessoal": {
       "conta": "RECEITA CORRENTE LÍQUIDA AJUSTADA PARA CÁLCULO DOS LIMITES DA DESPESA COM PESSOAL (IX) = (V - VI - VII - VIII)",
       "meses": [
-       333882769.85,
-       385800282.95,
        374492742.61,
        463008567.3,
        427849634.34,
@@ -5885,9 +5883,11 @@
        354887316.94,
        393497641.42,
        407792425,
-       371507273.8
+       371507273.8,
+       392303912.57,
+       409349997.17
       ],
-      "total": 4739605553.05,
+      "total": 4821576409.99,
       "previsao": 4665571439
      }
     }

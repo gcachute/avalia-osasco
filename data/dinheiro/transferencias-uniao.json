@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-11-05",
+ "coletadoEm": "2026-12-01",
  "fonte": "Portal da Transparência (CGU), transferências da União a municípios",
  "url": "https://portaldatransparencia.gov.br/transferencias",
  "meses": {
@@ -1170,6 +1170,85 @@
     "educacao": 4914801.38
    },
    "entidades": 0
+  },
+  "202605": {
+   "prefeitura": {
+    "fundeb": 5333201.53,
+    "fpm": 11360474.12,
+    "royalties": 631185.3,
+    "assistencia": 1743072.74,
+    "sus": 27543507.53,
+    "educacao": 4842499.52,
+    "especiais": 995000
+   },
+   "entidades": 331960
+  },
+  "202606": {
+   "prefeitura": {
+    "fundeb": 5712528.14,
+    "fpm": 11969297.42,
+    "royalties": 657957.24,
+    "assistencia": 1369420.78,
+    "outras": 60000,
+    "sus": 29510618.09,
+    "educacao": 4834402.61
+   },
+   "entidades": 700000
+  },
+  "202607": {
+   "prefeitura": {
+    "fundeb": 3677912.35,
+    "fpm": 7532613.88,
+    "royalties": 777388.42,
+    "assistencia": 715012,
+    "sus": 14838126.01,
+    "educacao": 4810830.71,
+    "outras": 49041.6
+   },
+   "entidades": 209560
+  },
+  "202608": {
+   "prefeitura": {
+    "fundeb": 4867736.96,
+    "fpm": 10101251.3,
+    "royalties": 548616.09,
+    "assistencia": 392789.19,
+    "sus": 10311498.56,
+    "educacao": 4313841.33,
+    "outras": 107317.91
+   },
+   "entidades": 178455
+  },
+  "202609": {
+   "prefeitura": {
+    "fundeb": 3967954.75,
+    "fpm": 8080885.35,
+    "royalties": 528874.96,
+    "assistencia": 417777.86,
+    "outras": 20000,
+    "sus": 10122987.26,
+    "educacao": 5683934.79
+   },
+   "entidades": 224405
+  },
+  "202610": {
+   "prefeitura": {
+    "fundeb": 4562600.82,
+    "fpm": 8216381.2,
+    "royalties": 706412.7,
+    "assistencia": 414784.2,
+    "sus": 10699737.02,
+    "educacao": 3142156.95
+   },
+   "entidades": 189261
+  },
+  "202611": {
+   "prefeitura": {
+    "assistencia": 291657.37,
+    "sus": 9791807.68,
+    "educacao": 3384959.52
+   },
+   "entidades": 276835
   }
  }
 }

@@ -1,29 +1,8 @@
 {
- "coletadoEm": "2026-11-05",
+ "coletadoEm": "2026-12-01",
  "fonte": "Câmara dos Deputados e Senado Federal, dados abertos",
  "url": "https://dadosabertos.camara.leg.br",
  "parlamentares": {
-  "JULIANA CARDOSO": {
-   "casa": "camara",
-   "id": 220640,
-   "nome": "Juliana Cardoso",
-   "sexo": "F",
-   "uf": "SP",
-   "partido": "PT",
-   "partidos": [
-    {
-     "sigla": "PT",
-     "desde": "2023-02-01"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/220640",
-   "foto": "/fotos/parlamentares/camara-220640.jpg",
-   "indicacaoDe": null
-  },
   "TABATA AMARAL": {
    "casa": "camara",
    "id": 204534,
@@ -50,6 +29,27 @@
    "foto": "/fotos/parlamentares/camara-204534.jpg",
    "indicacaoDe": null
   },
+  "JULIANA CARDOSO": {
+   "casa": "camara",
+   "id": 220640,
+   "nome": "Juliana Cardoso",
+   "sexo": "F",
+   "uf": "SP",
+   "partido": "PT",
+   "partidos": [
+    {
+     "sigla": "PT",
+     "desde": "2023-02-01"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/220640",
+   "foto": "/fotos/parlamentares/camara-220640.jpg",
+   "indicacaoDe": null
+  },
   "ORLANDO SILVA": {
    "casa": "camara",
    "id": 178987,
@@ -71,6 +71,32 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/178987",
    "foto": "/fotos/parlamentares/camara-178987.jpg",
+   "indicacaoDe": null
+  },
+  "MARA GABRILLI": {
+   "casa": "senado",
+   "id": "5376",
+   "nome": "Mara Gabrilli",
+   "sexo": "F",
+   "uf": "SP",
+   "partido": "PSD",
+   "partidos": [
+    {
+     "sigla": "PSDB",
+     "desde": "2011-02-01"
+    },
+    {
+     "sigla": "PSD",
+     "desde": "2023-01-28"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    56,
+    57
+   ],
+   "perfil": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
+   "foto": "/fotos/parlamentares/senado-5376.jpg",
    "indicacaoDe": null
   },
   "EDUARDO BOLSONARO": {
@@ -106,32 +132,6 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/92346",
    "foto": "/fotos/parlamentares/camara-92346.jpg",
-   "indicacaoDe": null
-  },
-  "MARA GABRILLI": {
-   "casa": "senado",
-   "id": "5376",
-   "nome": "Mara Gabrilli",
-   "sexo": "F",
-   "uf": "SP",
-   "partido": "PSD",
-   "partidos": [
-    {
-     "sigla": "PSDB",
-     "desde": "2011-02-01"
-    },
-    {
-     "sigla": "PSD",
-     "desde": "2023-01-28"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    56,
-    57
-   ],
-   "perfil": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
-   "foto": "/fotos/parlamentares/senado-5376.jpg",
    "indicacaoDe": null
   },
   "VICENTINHO": {
@@ -187,6 +187,32 @@
    "foto": "/fotos/parlamentares/camara-178989.jpg",
    "indicacaoDe": null
   },
+  "MARIA ROSAS": {
+   "casa": "camara",
+   "id": 204540,
+   "nome": "Maria Rosas",
+   "sexo": "F",
+   "uf": "SP",
+   "partido": "REPUBLICANOS",
+   "partidos": [
+    {
+     "sigla": "PRB",
+     "desde": "2019-02-01"
+    },
+    {
+     "sigla": "REPUBLICANOS",
+     "desde": "2019-08-16"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    56,
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/204540",
+   "foto": "/fotos/parlamentares/camara-204540.jpg",
+   "indicacaoDe": null
+  },
   "DELEGADO PALUMBO": {
    "casa": "camara",
    "id": 220652,
@@ -210,6 +236,33 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/220652",
    "foto": "/fotos/parlamentares/camara-220652.jpg",
+   "indicacaoDe": null
+  },
+  "MIGUEL LOMBARDI": {
+   "casa": "camara",
+   "id": 178985,
+   "nome": "Miguel Lombardi",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PL",
+   "partidos": [
+    {
+     "sigla": "PR",
+     "desde": "2015-02-01"
+    },
+    {
+     "sigla": "PL",
+     "desde": "2019-05-22"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    55,
+    56,
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/178985",
+   "foto": "/fotos/parlamentares/camara-178985.jpg",
    "indicacaoDe": null
   },
   "GILBERTO NASCIMENTO": {
@@ -252,57 +305,25 @@
    "foto": "/fotos/parlamentares/camara-74270.jpg",
    "indicacaoDe": null
   },
-  "MIGUEL LOMBARDI": {
+  "KIKO CELEGUIM": {
    "casa": "camara",
-   "id": 178985,
-   "nome": "Miguel Lombardi",
+   "id": 162067,
+   "nome": "Kiko Celeguim",
    "sexo": "M",
    "uf": "SP",
-   "partido": "PL",
+   "partido": "PT",
    "partidos": [
     {
-     "sigla": "PR",
-     "desde": "2015-02-01"
-    },
-    {
-     "sigla": "PL",
-     "desde": "2019-05-22"
+     "sigla": "PT",
+     "desde": "2023-02-01"
     }
    ],
    "situacao": "Exercício",
    "legislaturas": [
-    55,
-    56,
     57
    ],
-   "perfil": "https://www.camara.leg.br/deputados/178985",
-   "foto": "/fotos/parlamentares/camara-178985.jpg",
-   "indicacaoDe": null
-  },
-  "MARIA ROSAS": {
-   "casa": "camara",
-   "id": 204540,
-   "nome": "Maria Rosas",
-   "sexo": "F",
-   "uf": "SP",
-   "partido": "REPUBLICANOS",
-   "partidos": [
-    {
-     "sigla": "PRB",
-     "desde": "2019-02-01"
-    },
-    {
-     "sigla": "REPUBLICANOS",
-     "desde": "2019-08-16"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    56,
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/204540",
-   "foto": "/fotos/parlamentares/camara-204540.jpg",
+   "perfil": "https://www.camara.leg.br/deputados/162067",
+   "foto": "/fotos/parlamentares/camara-162067.jpg",
    "indicacaoDe": null
   },
   "FABIO TERUEL": {
@@ -324,27 +345,6 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/220653",
    "foto": "/fotos/parlamentares/camara-220653.jpg",
-   "indicacaoDe": null
-  },
-  "KIKO CELEGUIM": {
-   "casa": "camara",
-   "id": 162067,
-   "nome": "Kiko Celeguim",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PT",
-   "partidos": [
-    {
-     "sigla": "PT",
-     "desde": "2023-02-01"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/162067",
-   "foto": "/fotos/parlamentares/camara-162067.jpg",
    "indicacaoDe": null
   },
   "NILTO TATTO": {
@@ -652,29 +652,26 @@
    "foto": "/fotos/parlamentares/senado-6008.jpg",
    "indicacaoDe": null
   },
-  "FELIPE BECARI": {
+  "ALFREDINHO": {
    "casa": "camara",
-   "id": 220646,
-   "nome": "Felipe Becari",
+   "id": 221148,
+   "nome": "Alfredinho",
    "sexo": "M",
    "uf": "SP",
-   "partido": "PODE",
+   "partido": "PT",
    "partidos": [
     {
-     "sigla": "UNIÃO",
-     "desde": "2023-02-01"
-    },
-    {
-     "sigla": "PODE",
-     "desde": "2026-03-25"
+     "sigla": "PT",
+     "desde": "2023-01-01"
     }
    ],
    "situacao": "Exercício",
    "legislaturas": [
+    56,
     57
    ],
-   "perfil": "https://www.camara.leg.br/deputados/220646",
-   "foto": "/fotos/parlamentares/camara-220646.jpg",
+   "perfil": "https://www.camara.leg.br/deputados/221148",
+   "foto": "/fotos/parlamentares/camara-221148.jpg",
    "indicacaoDe": null
   },
   "ARNALDO JARDIM": {
@@ -706,28 +703,6 @@
    "foto": "/fotos/parlamentares/camara-141391.jpg",
    "indicacaoDe": null
   },
-  "ALFREDINHO": {
-   "casa": "camara",
-   "id": 221148,
-   "nome": "Alfredinho",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PT",
-   "partidos": [
-    {
-     "sigla": "PT",
-     "desde": "2023-01-01"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    56,
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/221148",
-   "foto": "/fotos/parlamentares/camara-221148.jpg",
-   "indicacaoDe": null
-  },
   "RIBAMAR ANTONIO DA SILVA (EX-PARLAMENTAR RICARDO SILVA, NOS TERMOS ART. 78 LDO 2025 E DA MENSAGEM 95-CN, DE 06.11.25)": {
    "casa": "camara",
    "id": 175765,
@@ -752,6 +727,31 @@
    "perfil": "https://www.camara.leg.br/deputados/175765",
    "foto": "/fotos/parlamentares/camara-175765.jpg",
    "indicacaoDe": "RICARDO SILVA"
+  },
+  "FELIPE BECARI": {
+   "casa": "camara",
+   "id": 220646,
+   "nome": "Felipe Becari",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PODE",
+   "partidos": [
+    {
+     "sigla": "UNIÃO",
+     "desde": "2023-02-01"
+    },
+    {
+     "sigla": "PODE",
+     "desde": "2026-03-25"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/220646",
+   "foto": "/fotos/parlamentares/camara-220646.jpg",
+   "indicacaoDe": null
   },
   "MARCOS PEREIRA": {
    "casa": "camara",
@@ -1021,28 +1021,6 @@
    "foto": "/fotos/parlamentares/camara-204546.jpg",
    "indicacaoDe": null
   },
-  "RUI FALCAO": {
-   "casa": "camara",
-   "id": 73604,
-   "nome": "Rui Falcão",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PT",
-   "partidos": [
-    {
-     "sigla": "PT",
-     "desde": "2019-02-01"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    56,
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/73604",
-   "foto": "/fotos/parlamentares/camara-73604.jpg",
-   "indicacaoDe": null
-  },
   "ELI CORREA FILHO": {
    "casa": "camara",
    "id": 160532,
@@ -1070,28 +1048,26 @@
    "foto": "/fotos/parlamentares/camara-160532.jpg",
    "indicacaoDe": null
   },
-  "VANDERLEI MACRIS": {
+  "RUI FALCAO": {
    "casa": "camara",
-   "id": 141553,
-   "nome": "Vanderlei Macris",
+   "id": 73604,
+   "nome": "Rui Falcão",
    "sexo": "M",
    "uf": "SP",
-   "partido": "PSDB",
+   "partido": "PT",
    "partidos": [
     {
-     "sigla": "PSDB",
-     "desde": "2007-02-01"
+     "sigla": "PT",
+     "desde": "2019-02-01"
     }
    ],
-   "situacao": "Fim de Mandato",
+   "situacao": "Exercício",
    "legislaturas": [
-    53,
-    54,
-    55,
-    56
+    56,
+    57
    ],
-   "perfil": "https://www.camara.leg.br/deputados/141553",
-   "foto": "/fotos/parlamentares/camara-141553.jpg",
+   "perfil": "https://www.camara.leg.br/deputados/73604",
+   "foto": "/fotos/parlamentares/camara-73604.jpg",
    "indicacaoDe": null
   },
   "ANTONIO BULHOES": {
@@ -1119,6 +1095,30 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/141383",
    "foto": "/fotos/parlamentares/camara-141383.jpg",
+   "indicacaoDe": null
+  },
+  "VANDERLEI MACRIS": {
+   "casa": "camara",
+   "id": 141553,
+   "nome": "Vanderlei Macris",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PSDB",
+   "partidos": [
+    {
+     "sigla": "PSDB",
+     "desde": "2007-02-01"
+    }
+   ],
+   "situacao": "Fim de Mandato",
+   "legislaturas": [
+    53,
+    54,
+    55,
+    56
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/141553",
+   "foto": "/fotos/parlamentares/camara-141553.jpg",
    "indicacaoDe": null
   },
   "PAULO TEIXEIRA": {
@@ -1169,6 +1169,27 @@
    "foto": "/fotos/parlamentares/camara-160589.jpg",
    "indicacaoDe": null
   },
+  "FRANCISCO CHAGAS": {
+   "casa": "camara",
+   "id": 172029,
+   "nome": "FRANCISCO CHAGAS",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PT",
+   "partidos": [
+    {
+     "sigla": "PT",
+     "desde": "2013-01-01"
+    }
+   ],
+   "situacao": "Fim de Mandato",
+   "legislaturas": [
+    54
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/172029",
+   "foto": "/fotos/parlamentares/camara-172029.jpg",
+   "indicacaoDe": null
+  },
   "IVAN VALENTE": {
    "casa": "camara",
    "id": 73531,
@@ -1197,27 +1218,6 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/73531",
    "foto": "/fotos/parlamentares/camara-73531.jpg",
-   "indicacaoDe": null
-  },
-  "FRANCISCO CHAGAS": {
-   "casa": "camara",
-   "id": 172029,
-   "nome": "FRANCISCO CHAGAS",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PT",
-   "partidos": [
-    {
-     "sigla": "PT",
-     "desde": "2013-01-01"
-    }
-   ],
-   "situacao": "Fim de Mandato",
-   "legislaturas": [
-    54
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/172029",
-   "foto": "/fotos/parlamentares/camara-172029.jpg",
    "indicacaoDe": null
   },
   "CELSO RUSSOMANNO": {

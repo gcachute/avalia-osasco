@@ -1,7 +1,7 @@
 {
  "fonte": "TCE-SP, Portal da Transparência Municipal (dados do sistema AUDESP)",
  "url": "https://transparencia.tce.sp.gov.br/",
- "coletadoEm": "2026-11-05",
+ "coletadoEm": "2026-12-01",
  "anos": {
   "2017": {
    "meses": [
@@ -1345,60 +1345,67 @@
      "liquidado": 10349340.97,
      "pago": 10296445.11,
      "anulado": 15401.400000000001
+    },
+    {
+     "mes": 10,
+     "empenhado": 15707486.18,
+     "liquidado": 11232250.390000002,
+     "pago": 11306815.770000001,
+     "anulado": 485974.20999999996
     }
    ],
-   "empenhado": 111197150.73,
-   "liquidado": 85462413.83,
-   "pago": 84492349.06,
-   "anulado": 13924875.46,
+   "empenhado": 126904636.91,
+   "liquidado": 96694664.22,
+   "pago": 95799164.83,
+   "anulado": 14410849.67,
    "maioresFornecedores": [
     {
      "nome": "CAMARA MUNICIPAL DE OSASCO",
-     "pago": 52043697.43
+     "pago": 57644240.31
     },
     {
      "nome": "TETO CONSTRUTORA S A",
-     "pago": 7094005.8
+     "pago": 9162680.97
     },
     {
      "nome": "INSTITUTO NACIONAL DA SEGURIDADE SOCIAL",
-     "pago": 4576717.88
+     "pago": 5152310.51
     },
     {
      "nome": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S A",
-     "pago": 4191377.38
+     "pago": 4777522.38
     },
     {
      "nome": "IPMO INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE OSASCO",
-     "pago": 2501739.85
+     "pago": 2817551.36
     },
     {
      "nome": "BRASIL COMPANY NEGOCIOS EMPRESARIAIS LTDA",
-     "pago": 1995446.84
+     "pago": 2257816.24
     },
     {
      "nome": "RED PROG AGENCIA DE PUBLICIDADE LTDA",
-     "pago": 1613101.13
+     "pago": 1834779.98
     },
     {
      "nome": "MOVIMENTO EMPRESA JORNALISTICA E EDITORA LTDA",
-     "pago": 1301879.5
+     "pago": 1501143.3
     },
     {
-     "nome": "P S TECNOLOGIA LTDA",
-     "pago": 1272358.75
+     "nome": "P S TECNOLOGIA LTDA EPP",
+     "pago": 1411522.5
     },
     {
      "nome": "VILLE SERVICOS E NEGOCIOS LTDA",
-     "pago": 1197709.82
+     "pago": 1389306.55
     },
     {
      "nome": "JUMPER SEGURANCA E VIGILANCIA PATRIMONIAL LTDA",
-     "pago": 1013072.5
+     "pago": 1306212.82
     },
     {
-     "nome": "IGECS INSTITUTO DE GESTAO DE CIDADES",
-     "pago": 822500
+     "nome": "LEVEL WORK SOLUCOES E SERVICOS LTDA",
+     "pago": 1004901.1
     }
    ]
   }

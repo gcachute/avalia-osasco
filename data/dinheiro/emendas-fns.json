@@ -1,7 +1,7 @@
 {
   "fonte": "Fundo Nacional de Saúde, Consulta FNS (repasses do dia)",
   "url": "https://consultafns.saude.gov.br/#/repasse-dia",
-  "coletadoEm": "2026-11-05",
+  "coletadoEm": "2026-12-01",
   "repasses": [
     {
       "ano": 2024,
@@ -954,21 +954,6 @@
       "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
       "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
       "cnpj": "13897329000149",
-      "portaria": "7345/2025",
-      "proposta": "36000671064202500",
-      "parlamentar": "ARNALDO JARDIM",
-      "partido": "CIDADANIA",
-      "emenda": "23560003",
-      "competencia": "Única em 2025",
-      "destino": "INCREMENTO MAC",
-      "valor": 1000000
-    },
-    {
-      "ano": 2025,
-      "tipo": "EMENDA INDIVIDUAL",
-      "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-      "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-      "cnpj": "13897329000149",
       "portaria": "7360/2025",
       "proposta": "36000671361202500",
       "parlamentar": "JEFFERSON CAMPOS",
@@ -977,6 +962,21 @@
       "competencia": "Única em 2025",
       "destino": "INCREMENTO MAC",
       "valor": 2000000
+    },
+    {
+      "ano": 2025,
+      "tipo": "EMENDA INDIVIDUAL",
+      "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+      "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+      "cnpj": "13897329000149",
+      "portaria": "7345/2025",
+      "proposta": "36000671064202500",
+      "parlamentar": "ARNALDO JARDIM",
+      "partido": "CIDADANIA",
+      "emenda": "23560003",
+      "competencia": "Única em 2025",
+      "destino": "INCREMENTO MAC",
+      "valor": 1000000
     },
     {
       "ano": 2025,
@@ -1007,21 +1007,6 @@
       "competencia": "Única em 2025",
       "destino": "INCREMENTO MAC",
       "valor": 3000000
-    },
-    {
-      "ano": 2025,
-      "tipo": "EMENDA INDIVIDUAL",
-      "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-      "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-      "cnpj": "13897329000149",
-      "portaria": "7632/2025",
-      "proposta": "36000677740202500",
-      "parlamentar": "PAULO FREIRE COSTA",
-      "partido": "PL",
-      "emenda": "28130010",
-      "competencia": "Única em 2025",
-      "destino": "INCREMENTO MAC",
-      "valor": 200000
     },
     {
       "ano": 2025,
@@ -1209,6 +1194,21 @@
       "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
       "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
       "cnpj": "13897329000149",
+      "portaria": "12449/2026",
+      "proposta": "36000822228202600",
+      "parlamentar": "SÂMIA BOMFIM",
+      "partido": "PSOL",
+      "emenda": "41300018",
+      "competencia": "Única em 2026",
+      "destino": "INCREMENTO MAC",
+      "valor": 200000
+    },
+    {
+      "ano": 2026,
+      "tipo": "EMENDA INDIVIDUAL",
+      "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+      "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+      "cnpj": "13897329000149",
       "portaria": "7554/2025",
       "proposta": "36000677171202500",
       "parlamentar": "MISSIONÁRIO JOSÉ OLIMPIO",
@@ -1262,6 +1262,21 @@
       "competencia": "Única em 2026",
       "destino": "INCREMENTO MAC",
       "valor": 200000
+    },
+    {
+      "ano": 2026,
+      "tipo": "EMENDA INDIVIDUAL",
+      "acao": "EMENDA - INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+      "entidade": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+      "cnpj": "13897329000149",
+      "portaria": "10436/2026",
+      "proposta": "36000747730202600",
+      "parlamentar": "FÁBIO TERUEL",
+      "partido": "MDB",
+      "emenda": "43700002",
+      "competencia": "Única em 2026",
+      "destino": "INCREMENTO MAC",
+      "valor": 10063002
     },
     {
       "ano": 2026,
