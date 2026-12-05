@@ -1,7 +1,7 @@
 {
   "fonte": "Receita Federal, cadastro de CNPJ (BrasilAPI)",
   "url": "https://brasilapi.com.br/docs",
-  "coletadoEm": "2026-12-01",
+  "coletadoEm": "2026-12-05",
   "sedes": {
     "18160462000131": {
       "municipio": "SAO PAULO",
@@ -836,6 +836,18 @@
       "uf": "SP"
     },
     "53415634000171": {
+      "municipio": "OSASCO",
+      "uf": "SP"
+    },
+    "48807338000186": {
+      "municipio": "BRAGANCA PAULISTA",
+      "uf": "SP"
+    },
+    "54209506000134": {
+      "municipio": "CURITIBA",
+      "uf": "PR"
+    },
+    "35931217000108": {
       "municipio": "OSASCO",
       "uf": "SP"
     }

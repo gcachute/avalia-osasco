@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-01",
+ "coletadoEm": "2026-12-05",
  "fonte": "Portal da Transparência (CGU), transferências da União a municípios",
  "url": "https://portaldatransparencia.gov.br/transferencias",
  "meses": {
@@ -1245,10 +1245,10 @@
   "202611": {
    "prefeitura": {
     "assistencia": 291657.37,
-    "sus": 9791807.68,
+    "sus": 20054809.68,
     "educacao": 3384959.52
    },
-   "entidades": 276835
+   "entidades": 479835
   }
  }
 }

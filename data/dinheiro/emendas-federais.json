@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-01",
+ "coletadoEm": "2026-12-05",
  "fonte": "Portal da Transparência (CGU), emendas parlamentares",
  "url": "https://portaldatransparencia.gov.br/emendas",
  "recebimentos": [
@@ -10,6 +10,36 @@
    "mes": "2026-11",
    "favorecido": "AVA-SP ASSOCIACAO VERBO AMAR, VALORIZANDO A VIDA E RESGATANDO A DIGNIDADE",
    "cnpj": "35931217000108",
+   "destino": "entidade",
+   "valor": 200000
+  },
+  {
+   "codigo": "202641300018",
+   "autor": "SAMIA BOMFIM",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-11",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 200000
+  },
+  {
+   "codigo": "202643700002",
+   "autor": "FABIO TERUEL",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-11",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 10063002
+  },
+  {
+   "codigo": "202641300008",
+   "autor": "SAMIA BOMFIM",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-11",
+   "favorecido": "INSTITUTO DIVERTERE",
+   "cnpj": "29057376000114",
    "destino": "entidade",
    "valor": 200000
   },
@@ -54,14 +84,14 @@
    "valor": 1224000
   },
   {
-   "codigo": "202650410001",
-   "autor": "COM. DA SAUDE",
-   "tipo": "Emenda de Comissão",
+   "codigo": "202640940003",
+   "autor": "MARA GABRILLI",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
    "mes": "2026-06",
    "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
    "cnpj": "13897329000149",
    "destino": "prefeitura",
-   "valor": 6395000
+   "valor": 300000
   },
   {
    "codigo": "202650410002",
@@ -74,14 +104,14 @@
    "valor": 2500000
   },
   {
-   "codigo": "202640940003",
-   "autor": "MARA GABRILLI",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "codigo": "202650410001",
+   "autor": "COM. DA SAUDE",
+   "tipo": "Emenda de Comissão",
    "mes": "2026-06",
    "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
    "cnpj": "13897329000149",
    "destino": "prefeitura",
-   "valor": 300000
+   "valor": 6395000
   },
   {
    "codigo": "202530880017",
@@ -104,36 +134,6 @@
    "valor": 300000
   },
   {
-   "codigo": "202637460005",
-   "autor": "RENATA ABREU",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2026-05",
-   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
-   "cnpj": "13929258000119",
-   "destino": "prefeitura",
-   "valor": 100000
-  },
-  {
-   "codigo": "202641190005",
-   "autor": "MARIA ROSAS",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2026-05",
-   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
-   "cnpj": "13929258000119",
-   "destino": "prefeitura",
-   "valor": 500000
-  },
-  {
-   "codigo": "202643490004",
-   "autor": "DELEGADO PALUMBO",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2026-05",
-   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
-   "cnpj": "13929258000119",
-   "destino": "prefeitura",
-   "valor": 200000
-  },
-  {
    "codigo": "202637300004",
    "autor": "MIGUEL LOMBARDI",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -154,24 +154,34 @@
    "valor": 200000
   },
   {
-   "codigo": "202671250001",
-   "autor": "BANCADA DE SAO PAULO",
-   "tipo": "Emenda de Bancada",
-   "mes": "2026-05",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 2720000
-  },
-  {
-   "codigo": "202637370016",
-   "autor": "ORLANDO SILVA",
+   "codigo": "202643490004",
+   "autor": "DELEGADO PALUMBO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
    "mes": "2026-05",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
+   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
+   "cnpj": "13929258000119",
    "destino": "prefeitura",
-   "valor": 2000000
+   "valor": 200000
+  },
+  {
+   "codigo": "202637460005",
+   "autor": "RENATA ABREU",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-05",
+   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
+   "cnpj": "13929258000119",
+   "destino": "prefeitura",
+   "valor": 100000
+  },
+  {
+   "codigo": "202641190005",
+   "autor": "MARIA ROSAS",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-05",
+   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
+   "cnpj": "13929258000119",
+   "destino": "prefeitura",
+   "valor": 500000
   },
   {
    "codigo": "202641190001",
@@ -182,6 +192,36 @@
    "cnpj": "13897329000149",
    "destino": "prefeitura",
    "valor": 300000
+  },
+  {
+   "codigo": "202671250001",
+   "autor": "BANCADA DE SAO PAULO",
+   "tipo": "Emenda de Bancada",
+   "mes": "2026-05",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 2720000
+  },
+  {
+   "codigo": "202643700001",
+   "autor": "FABIO TERUEL",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-05",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 10063001
+  },
+  {
+   "codigo": "202637370016",
+   "autor": "ORLANDO SILVA",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2026-05",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 2000000
   },
   {
    "codigo": "202650410002",
@@ -202,16 +242,6 @@
    "cnpj": "13897329000149",
    "destino": "prefeitura",
    "valor": 200000
-  },
-  {
-   "codigo": "202643700001",
-   "autor": "FABIO TERUEL",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2026-05",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 10063001
   },
   {
    "codigo": "202637350007",
@@ -294,6 +324,16 @@
    "valor": 10000000
   },
   {
+   "codigo": "202515680006",
+   "autor": "GILBERTO NASCIMENTO",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2025-10",
+   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
+   "cnpj": "13929258000119",
+   "destino": "prefeitura",
+   "valor": 300000
+  },
+  {
    "codigo": "202541190001",
    "autor": "MARIA ROSAS",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -304,14 +344,14 @@
    "valor": 500000
   },
   {
-   "codigo": "202515680006",
-   "autor": "GILBERTO NASCIMENTO",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "codigo": "202550410002",
+   "autor": "COM. DA SAUDE",
+   "tipo": "Emenda de Comissão",
    "mes": "2025-10",
-   "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE OSASCO",
-   "cnpj": "13929258000119",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
    "destino": "prefeitura",
-   "valor": 300000
+   "valor": 4000000
   },
   {
    "codigo": "202544020003",
@@ -334,16 +374,6 @@
    "valor": 200000
   },
   {
-   "codigo": "202550410002",
-   "autor": "COM. DA SAUDE",
-   "tipo": "Emenda de Comissão",
-   "mes": "2025-10",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 4000000
-  },
-  {
    "codigo": "202543680007",
    "autor": "ERIKA HILTON",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -352,16 +382,6 @@
    "cnpj": "23794590000177",
    "destino": "entidade",
    "valor": 500000
-  },
-  {
-   "codigo": "202471200006",
-   "autor": "BANCADA DO RIO DE JANEIRO",
-   "tipo": "Emenda de Bancada",
-   "mes": "2025-09",
-   "favorecido": "INSTITUTO MAXIMO REALIZA",
-   "cnpj": "32015402000156",
-   "destino": "entidade",
-   "valor": 2332010
   },
   {
    "codigo": "202443500007",
@@ -374,14 +394,14 @@
    "valor": 1000000
   },
   {
-   "codigo": "202542210001",
-   "autor": "GIORDANO",
-   "tipo": "Emenda Individual - Transferências Especiais",
+   "codigo": "202471200006",
+   "autor": "BANCADA DO RIO DE JANEIRO",
+   "tipo": "Emenda de Bancada",
    "mes": "2025-09",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 19800000
+   "favorecido": "INSTITUTO MAXIMO REALIZA",
+   "cnpj": "32015402000156",
+   "destino": "entidade",
+   "valor": 2332010
   },
   {
    "codigo": "202543490001",
@@ -394,44 +414,24 @@
    "valor": 1980000
   },
   {
-   "codigo": "202542580002",
-   "autor": "ALFREDINHO",
+   "codigo": "202542210001",
+   "autor": "GIORDANO",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2025-09",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 19800000
+  },
+  {
+   "codigo": "202543720003",
+   "autor": "FELIPE BECARI",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
    "mes": "2025-08",
    "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
    "cnpj": "13897329000149",
    "destino": "prefeitura",
    "valor": 10000000
-  },
-  {
-   "codigo": "202542210004",
-   "autor": "GIORDANO",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2025-08",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 23269858
-  },
-  {
-   "codigo": "202523560003",
-   "autor": "ARNALDO JARDIM",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2025-08",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 1000000
-  },
-  {
-   "codigo": "202544020016",
-   "autor": "JULIANA CARDOSO",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2025-08",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 100000
   },
   {
    "codigo": "202515680005",
@@ -454,24 +454,14 @@
    "valor": 3000000
   },
   {
-   "codigo": "202543720003",
-   "autor": "FELIPE BECARI",
+   "codigo": "202544020016",
+   "autor": "JULIANA CARDOSO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
    "mes": "2025-08",
    "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
    "cnpj": "13897329000149",
    "destino": "prefeitura",
-   "valor": 10000000
-  },
-  {
-   "codigo": "202541610001",
-   "autor": "MARCOS PEREIRA",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2025-08",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 2000000
+   "valor": 100000
   },
   {
    "codigo": "202541300001",
@@ -484,14 +474,44 @@
    "valor": 500000
   },
   {
-   "codigo": "202525200003",
-   "autor": "CARLOS ZARATTINI",
+   "codigo": "202541610001",
+   "autor": "MARCOS PEREIRA",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2025-07",
+   "mes": "2025-08",
    "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
    "cnpj": "13897329000149",
    "destino": "prefeitura",
-   "valor": 300000
+   "valor": 2000000
+  },
+  {
+   "codigo": "202542210004",
+   "autor": "GIORDANO",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2025-08",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 23269858
+  },
+  {
+   "codigo": "202523560003",
+   "autor": "ARNALDO JARDIM",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2025-08",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 1000000
+  },
+  {
+   "codigo": "202542580002",
+   "autor": "ALFREDINHO",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2025-08",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 10000000
   },
   {
    "codigo": "202544050003",
@@ -502,6 +522,16 @@
    "cnpj": "13897329000149",
    "destino": "prefeitura",
    "valor": 2900000
+  },
+  {
+   "codigo": "202525200003",
+   "autor": "CARLOS ZARATTINI",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2025-07",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 300000
   },
   {
    "codigo": "202542210003",
@@ -544,16 +574,6 @@
    "valor": 119195
   },
   {
-   "codigo": "202437460003",
-   "autor": "RENATA ABREU",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2025-02",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 1814027
-  },
-  {
    "codigo": "202425170011",
    "autor": "VINICIUS CARVALHO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -562,6 +582,16 @@
    "cnpj": "13897329000149",
    "destino": "prefeitura",
    "valor": 3000000
+  },
+  {
+   "codigo": "202437460003",
+   "autor": "RENATA ABREU",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2025-02",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 1814027
   },
   {
    "codigo": "201737730004",
@@ -594,16 +624,6 @@
    "valor": 200000
   },
   {
-   "codigo": "202428130003",
-   "autor": "PAULO FREIRE COSTA",
-   "tipo": "Emenda Individual - Transferências Especiais",
-   "mes": "2024-12",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 92000
-  },
-  {
    "codigo": "202415680019",
    "autor": "GILBERTO NASCIMENTO",
    "tipo": "Emenda Individual - Transferências Especiais",
@@ -612,6 +632,16 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 2670731.79
+  },
+  {
+   "codigo": "202428130003",
+   "autor": "PAULO FREIRE COSTA",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2024-12",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 92000
   },
   {
    "codigo": "202415810013",
@@ -634,16 +664,6 @@
    "valor": 1000000
   },
   {
-   "codigo": "202441550010",
-   "autor": "KIM KATAGUIRI",
-   "tipo": "Emenda Individual - Transferências Especiais",
-   "mes": "2024-07",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 755000
-  },
-  {
    "codigo": "202442210001",
    "autor": "GIORDANO",
    "tipo": "Emenda Individual - Transferências Especiais",
@@ -662,6 +682,16 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 329268.21
+  },
+  {
+   "codigo": "202441550010",
+   "autor": "KIM KATAGUIRI",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2024-07",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 755000
   },
   {
    "codigo": "202181000740",
@@ -764,16 +794,6 @@
    "valor": 250000
   },
   {
-   "codigo": "202241320014",
-   "autor": "TABATA AMARAL",
-   "tipo": "Emenda Individual - Transferências Especiais",
-   "mes": "2023-03",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 523000
-  },
-  {
    "codigo": "202219970016",
    "autor": "VICENTINHO",
    "tipo": "Emenda Individual - Transferências Especiais",
@@ -792,6 +812,16 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 250000
+  },
+  {
+   "codigo": "202241320014",
+   "autor": "TABATA AMARAL",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2023-03",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 523000
   },
   {
    "codigo": "201837460007",
@@ -854,16 +884,6 @@
    "valor": 2903142.33
   },
   {
-   "codigo": "202081000254",
-   "autor": "RELATOR GERAL",
-   "tipo": "Emenda de Relator",
-   "mes": "2021-11",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 1185289.74
-  },
-  {
    "codigo": "201625170004",
    "autor": "VINICIUS CARVALHO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -872,6 +892,16 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 222743.95
+  },
+  {
+   "codigo": "202081000254",
+   "autor": "RELATOR GERAL",
+   "tipo": "Emenda de Relator",
+   "mes": "2021-11",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 1185289.74
   },
   {
    "codigo": "202181000791",
@@ -894,26 +924,6 @@
    "valor": 1452316.01
   },
   {
-   "codigo": "202127990019",
-   "autor": "ELI CORREA FILHO",
-   "tipo": "Emenda Individual - Transferências Especiais",
-   "mes": "2021-09",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 500000
-  },
-  {
-   "codigo": "202190320006",
-   "autor": "RUI FALCAO",
-   "tipo": "Emenda Individual - Transferências Especiais",
-   "mes": "2021-09",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 300000
-  },
-  {
    "codigo": "202115810017",
    "autor": "JEFFERSON CAMPOS",
    "tipo": "Emenda Individual - Transferências Especiais",
@@ -922,6 +932,16 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 500000
+  },
+  {
+   "codigo": "202125200006",
+   "autor": "CARLOS ZARATTINI",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2021-09",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 300000
   },
   {
    "codigo": "202137350005",
@@ -944,14 +964,24 @@
    "valor": 1298597.46
   },
   {
-   "codigo": "202125200006",
-   "autor": "CARLOS ZARATTINI",
+   "codigo": "202190320006",
+   "autor": "RUI FALCAO",
    "tipo": "Emenda Individual - Transferências Especiais",
    "mes": "2021-09",
    "favorecido": "MUNICIPIO DE OSASCO",
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 300000
+  },
+  {
+   "codigo": "202127990019",
+   "autor": "ELI CORREA FILHO",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2021-09",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 500000
   },
   {
    "codigo": "202081000215",
@@ -1024,6 +1054,16 @@
    "valor": 1244212.42
   },
   {
+   "codigo": "202025200003",
+   "autor": "CARLOS ZARATTINI",
+   "tipo": "Emenda Individual - Transferências Especiais",
+   "mes": "2020-12",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 200000
+  },
+  {
    "codigo": "201625170004",
    "autor": "VINICIUS CARVALHO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -1042,16 +1082,6 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 316090.51
-  },
-  {
-   "codigo": "202025200003",
-   "autor": "CARLOS ZARATTINI",
-   "tipo": "Emenda Individual - Transferências Especiais",
-   "mes": "2020-12",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 200000
   },
   {
    "codigo": "201737460001",
@@ -1204,26 +1234,6 @@
    "valor": 789783.72
   },
   {
-   "codigo": "201637730008",
-   "autor": "VALMIR PRASCIDELLI",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2018-12",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 410668.77
-  },
-  {
-   "codigo": "201625190006",
-   "autor": "ANTONIO BULHOES",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2018-12",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 328179.48
-  },
-  {
    "codigo": "201623660002",
    "autor": "VANDERLEI MACRIS",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -1244,6 +1254,16 @@
    "valor": 95734.32
   },
   {
+   "codigo": "201625190006",
+   "autor": "ANTONIO BULHOES",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2018-12",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 328179.48
+  },
+  {
    "codigo": "201625170004",
    "autor": "VINICIUS CARVALHO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -1252,6 +1272,16 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 50000
+  },
+  {
+   "codigo": "201637730008",
+   "autor": "VALMIR PRASCIDELLI",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2018-12",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 410668.77
   },
   {
    "codigo": "201625170004",
@@ -1264,14 +1294,14 @@
    "valor": 2221.38
   },
   {
-   "codigo": "201637730008",
-   "autor": "VALMIR PRASCIDELLI",
+   "codigo": "201615680001",
+   "autor": "GILBERTO NASCIMENTO",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
    "mes": "2018-09",
    "favorecido": "MUNICIPIO DE OSASCO",
    "cnpj": "46523171000104",
    "destino": "prefeitura",
-   "valor": 205877.07
+   "valor": 662811.12
   },
   {
    "codigo": "201637370010",
@@ -1284,6 +1314,16 @@
    "valor": 138108.95
   },
   {
+   "codigo": "201637730008",
+   "autor": "VALMIR PRASCIDELLI",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2018-09",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 205877.07
+  },
+  {
    "codigo": "201625190006",
    "autor": "ANTONIO BULHOES",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -1294,16 +1334,6 @@
    "valor": 53484.47
   },
   {
-   "codigo": "201615680001",
-   "autor": "GILBERTO NASCIMENTO",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2018-09",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 662811.12
-  },
-  {
    "codigo": "201625340015",
    "autor": "PAULO TEIXEIRA",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -1312,6 +1342,36 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 122925
+  },
+  {
+   "codigo": "201637730007",
+   "autor": "VALMIR PRASCIDELLI",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2018-07",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 46966.14
+  },
+  {
+   "codigo": "201615680001",
+   "autor": "GILBERTO NASCIMENTO",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2018-07",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 58991.02
+  },
+  {
+   "codigo": "201637370010",
+   "autor": "ORLANDO SILVA",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2018-07",
+   "favorecido": "MUNICIPIO DE OSASCO",
+   "cnpj": "46523171000104",
+   "destino": "prefeitura",
+   "valor": 59707.33
   },
   {
    "codigo": "201637730008",
@@ -1332,36 +1392,6 @@
    "cnpj": "46523171000104",
    "destino": "prefeitura",
    "valor": 605936.05
-  },
-  {
-   "codigo": "201615680001",
-   "autor": "GILBERTO NASCIMENTO",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2018-07",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 58991.02
-  },
-  {
-   "codigo": "201637730007",
-   "autor": "VALMIR PRASCIDELLI",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2018-07",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 46966.14
-  },
-  {
-   "codigo": "201637370010",
-   "autor": "ORLANDO SILVA",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2018-07",
-   "favorecido": "MUNICIPIO DE OSASCO",
-   "cnpj": "46523171000104",
-   "destino": "prefeitura",
-   "valor": 59707.33
   },
   {
    "codigo": "201623660002",
@@ -1464,6 +1494,16 @@
    "valor": 349380
   },
   {
+   "codigo": "201532280011",
+   "autor": "IVAN VALENTE",
+   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+   "mes": "2016-12",
+   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
+   "cnpj": "13897329000149",
+   "destino": "prefeitura",
+   "valor": 776962.56
+  },
+  {
    "codigo": "201627970006",
    "autor": "BRUNA FURLAN",
    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -1482,16 +1522,6 @@
    "cnpj": "13897329000149",
    "destino": "prefeitura",
    "valor": 400000
-  },
-  {
-   "codigo": "201532280011",
-   "autor": "IVAN VALENTE",
-   "tipo": "Emenda Individual - Transferências com Finalidade Definida",
-   "mes": "2016-12",
-   "favorecido": "FUNDO MUNICIPAL DE SAUDE DE OSASCO",
-   "cnpj": "13897329000149",
-   "destino": "prefeitura",
-   "valor": 776962.56
   },
   {
    "codigo": "Sem informação",
@@ -4656,7 +4686,7 @@
    "planoOrcamentario": "APOIO A PROJETOS DE INFRAESTRUTURA TURISTICA - DESPESAS DIVERSAS",
    "empenhado": 399813054,
    "liquidado": 14000,
-   "pago": 203023051.2
+   "pago": 203983070.2
   },
   "202339770011": {
    "ano": 2023,
@@ -5839,7 +5869,7 @@
    "planoOrcamentario": "FUNCIONAMENTO DE INSTITUICOES FEDERAIS DE ENSINO SUPERIOR - DESPESAS DIVERSAS",
    "empenhado": 2860915.6,
    "liquidado": 965969.03,
-   "pago": 2425649.28
+   "pago": 2424445.68
   },
   "202441300013": {
    "ano": 2024,
@@ -5982,7 +6012,7 @@
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS",
    "empenhado": 2105315467,
    "liquidado": 1958486818,
-   "pago": 2091548731
+   "pago": 2091256261
   },
   "202550410002": {
    "ano": 2025,
@@ -6008,7 +6038,7 @@
    "planoOrcamentario": "APOIO A PROJETOS DE DESENVOLVIMENTO SUSTENTAVEL LOCAL INTEGRADO",
    "empenhado": 684044820.03,
    "liquidado": 17141439.16,
-   "pago": 178271205.12
+   "pago": 181187711.04
   },
   "202539550005": {
    "ano": 2025,
@@ -6643,7 +6673,7 @@
    "programa": "ATENCAO ESPECIALIZADA A SAUDE",
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
-   "empenhado": 217967114,
+   "empenhado": 218117114,
    "liquidado": 172601824,
    "pago": 172601824
   },
@@ -6657,7 +6687,7 @@
    "acao": "PROMOCAO E FOMENTO A CULTURA BRASILEIRA",
    "planoOrcamentario": "PROMOCAO E FOMENTO A CULTURA BRASILEIRA - DESPESAS DIVERSAS",
    "empenhado": 3740000,
-   "liquidado": 2200000,
+   "liquidado": 2600000,
    "pago": 2200000
   },
   "202625200004": {
@@ -6682,7 +6712,7 @@
    "programa": "OCEANO, ZONA COSTEIRA E ANTARTICA",
    "acao": "APOIO LOGISTICO A PESQUISA CIENTIFICA NA ANTARTICA",
    "planoOrcamentario": "APOIO LOGISTICO A PESQUISA CIENTIFICA NA ANTARTICA",
-   "empenhado": 516460.9,
+   "empenhado": 550000,
    "liquidado": 400000,
    "pago": 400000
   },
@@ -6695,9 +6725,9 @@
    "programa": "ATENCAO ESPECIALIZADA A SAUDE",
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
-   "empenhado": 2212899458,
-   "liquidado": 1888779570,
-   "pago": 1888779570
+   "empenhado": 2212983205,
+   "liquidado": 1926266678,
+   "pago": 1926266678
   },
   "202650410002": {
    "ano": 2026,
@@ -6709,8 +6739,8 @@
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS",
    "empenhado": 1489620768,
-   "liquidado": 1395869348,
-   "pago": 1395869348
+   "liquidado": 1396069348,
+   "pago": 1388668241
   },
   "202650410004": {
    "ano": 2026,
@@ -6723,7 +6753,7 @@
    "planoOrcamentario": "ESTRUTURACAO DA REDE DE SERVICOS DE ATENCAO PRIMARIA A SAUDE - DESPESAS DIVERSAS",
    "empenhado": 81907661,
    "liquidado": 42400883,
-   "pago": 42400883
+   "pago": 40731431
   },
   "202650490001": {
    "ano": 2026,
@@ -6736,7 +6766,7 @@
    "planoOrcamentario": "ESTRUTURACAO DA REDE DE SERVICOS E FORTALECIMENTO DA GESTAO DO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS) - DESPESAS DIVERSAS",
    "empenhado": 209890425.55,
    "liquidado": 179874756.28,
-   "pago": 178813256.28
+   "pago": 179874756.28
   },
   "202660110001": {
    "ano": 2026,
@@ -6747,9 +6777,9 @@
    "programa": "DESENVOLVIMENTO REGIONAL E ORDENAMENTO TERRITORIAL",
    "acao": "APOIO A PROJETOS DE DESENVOLVIMENTO SUSTENTAVEL LOCAL INTEGRADO",
    "planoOrcamentario": "APOIO A PROJETOS DE DESENVOLVIMENTO SUSTENTAVEL LOCAL INTEGRADO",
-   "empenhado": 520528685.62,
-   "liquidado": 16230794.02,
-   "pago": 8811013.96
+   "empenhado": 525372167.06,
+   "liquidado": 17154721.18,
+   "pago": 9733404.07
   },
   "202639550005": {
    "ano": 2026,
@@ -6761,8 +6791,8 @@
    "acao": "DESENVOLVIMENTO DE ATIVIDADES E APOIO A PROGRAMAS, EVENTOS E PROJETOS DE ESPORTE AMADOR, EDUCACAO, LAZER E INCLUSAO SOCIAL",
    "planoOrcamentario": "DESENVOLVIMENTO DE ATIVIDADES E APOIO A PROGRAMAS, EVENTOS E PROJETOS DE ESPORTE AMADOR, EDUCACAO, LAZER E INCLUSAO SOCIAL - DESPESAS DIVERSAS",
    "empenhado": 1333696,
-   "liquidado": 206696,
-   "pago": 206696
+   "liquidado": 549696,
+   "pago": 549696
   },
   "202639550006": {
    "ano": 2026,
@@ -6813,8 +6843,8 @@
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "empenhado": 20126004,
-   "liquidado": 10063002,
-   "pago": 10063002
+   "liquidado": 20126004,
+   "pago": 20126004
   },
   "202615680001": {
    "ano": 2026,
@@ -6944,7 +6974,7 @@
    "planoOrcamentario": "DESENVOLVIMENTO DE ATIVIDADES E APOIO A PROGRAMAS, EVENTOS E PROJETOS DE ESPORTE AMADOR, EDUCACAO, LAZER E INCLUSAO SOCIAL - DESPESAS DIVERSAS",
    "empenhado": 1177971.2,
    "liquidado": 589971.2,
-   "pago": 393971.2
+   "pago": 589971.2
   },
   "202644020022": {
    "ano": 2026,
@@ -6982,8 +7012,8 @@
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "empenhado": 13608235,
-   "liquidado": 10800000,
-   "pago": 10800000
+   "liquidado": 12600000,
+   "pago": 12600000
   },
   "202641550001": {
    "ano": 2026,
@@ -7086,8 +7116,8 @@
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "empenhado": 39150000,
-   "liquidado": 11300000,
-   "pago": 11300000
+   "liquidado": 37550000,
+   "pago": 37550000
   },
   "202641610001": {
    "ano": 2026,
@@ -7125,8 +7155,8 @@
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS",
    "empenhado": 5050000,
-   "liquidado": 4030000,
-   "pago": 4030000
+   "liquidado": 5050000,
+   "pago": 4950000
   },
   "202641190002": {
    "ano": 2026,
@@ -7310,6 +7340,19 @@
    "liquidado": 0,
    "pago": 0
   },
+  "202641300008": {
+   "ano": 2026,
+   "numero": "0008",
+   "localidade": "SÃO PAULO (UF)",
+   "funcao": "Cultura",
+   "subfuncao": "Difusão cultural",
+   "programa": "DIREITO A CULTURA",
+   "acao": "PROMOCAO E FOMENTO A CULTURA BRASILEIRA",
+   "planoOrcamentario": "PROMOCAO E FOMENTO A CULTURA BRASILEIRA - DESPESAS DIVERSAS",
+   "empenhado": 2400000,
+   "liquidado": 1000000,
+   "pago": 1000000
+  },
   "202641300010": {
    "ano": 2026,
    "numero": "0010",
@@ -7333,8 +7376,8 @@
    "acao": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "planoOrcamentario": "INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS",
    "empenhado": 700000,
-   "liquidado": 0,
-   "pago": 0
+   "liquidado": 500000,
+   "pago": 500000
   },
   "202641320013": {
    "ano": 2026,
@@ -7372,7 +7415,7 @@
    "acao": "PROMOCAO E DEFESA DOS DIREITOS HUMANOS PARA TODOS E REPARACAO DE VIOLACOES",
    "planoOrcamentario": "PROMOCAO E DEFESA DOS DIREITOS HUMANOS PARA TODOS E REPARACAO DE VIOLACOES - DESPESAS DIVERSAS",
    "empenhado": 1400000,
-   "liquidado": 500000,
+   "liquidado": 750000,
    "pago": 500000
   },
   "202625170011": {

@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-01",
+ "coletadoEm": "2026-12-05",
  "fonte": "Câmara dos Deputados e Senado Federal, dados abertos",
  "url": "https://dadosabertos.camara.leg.br",
  "parlamentares": {
@@ -27,6 +27,49 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/204534",
    "foto": "/fotos/parlamentares/camara-204534.jpg",
+   "indicacaoDe": null
+  },
+  "SAMIA BOMFIM": {
+   "casa": "camara",
+   "id": 204535,
+   "nome": "Sâmia Bomfim",
+   "sexo": "F",
+   "uf": "SP",
+   "partido": "PSOL",
+   "partidos": [
+    {
+     "sigla": "PSOL",
+     "desde": "2019-02-01"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    56,
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/204535",
+   "foto": "/fotos/parlamentares/camara-204535.jpg",
+   "indicacaoDe": null
+  },
+  "FABIO TERUEL": {
+   "casa": "camara",
+   "id": 220653,
+   "nome": "Fábio Teruel",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "MDB",
+   "partidos": [
+    {
+     "sigla": "MDB",
+     "desde": "2023-02-01"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/220653",
+   "foto": "/fotos/parlamentares/camara-220653.jpg",
    "indicacaoDe": null
   },
   "JULIANA CARDOSO": {
@@ -160,84 +203,6 @@
    "foto": "/fotos/parlamentares/camara-74283.jpg",
    "indicacaoDe": null
   },
-  "RENATA ABREU": {
-   "casa": "camara",
-   "id": 178989,
-   "nome": "Renata Abreu",
-   "sexo": "F",
-   "uf": "SP",
-   "partido": "PODE",
-   "partidos": [
-    {
-     "sigla": "PTN",
-     "desde": "2015-02-01"
-    },
-    {
-     "sigla": "PODE",
-     "desde": "2017-05-19"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    55,
-    56,
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/178989",
-   "foto": "/fotos/parlamentares/camara-178989.jpg",
-   "indicacaoDe": null
-  },
-  "MARIA ROSAS": {
-   "casa": "camara",
-   "id": 204540,
-   "nome": "Maria Rosas",
-   "sexo": "F",
-   "uf": "SP",
-   "partido": "REPUBLICANOS",
-   "partidos": [
-    {
-     "sigla": "PRB",
-     "desde": "2019-02-01"
-    },
-    {
-     "sigla": "REPUBLICANOS",
-     "desde": "2019-08-16"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    56,
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/204540",
-   "foto": "/fotos/parlamentares/camara-204540.jpg",
-   "indicacaoDe": null
-  },
-  "DELEGADO PALUMBO": {
-   "casa": "camara",
-   "id": 220652,
-   "nome": "Delegado Palumbo",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PODE",
-   "partidos": [
-    {
-     "sigla": "MDB",
-     "desde": "2023-02-01"
-    },
-    {
-     "sigla": "PODE",
-     "desde": "2026-03-25"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/220652",
-   "foto": "/fotos/parlamentares/camara-220652.jpg",
-   "indicacaoDe": null
-  },
   "MIGUEL LOMBARDI": {
    "casa": "camara",
    "id": 178985,
@@ -305,6 +270,84 @@
    "foto": "/fotos/parlamentares/camara-74270.jpg",
    "indicacaoDe": null
   },
+  "DELEGADO PALUMBO": {
+   "casa": "camara",
+   "id": 220652,
+   "nome": "Delegado Palumbo",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PODE",
+   "partidos": [
+    {
+     "sigla": "MDB",
+     "desde": "2023-02-01"
+    },
+    {
+     "sigla": "PODE",
+     "desde": "2026-03-25"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/220652",
+   "foto": "/fotos/parlamentares/camara-220652.jpg",
+   "indicacaoDe": null
+  },
+  "RENATA ABREU": {
+   "casa": "camara",
+   "id": 178989,
+   "nome": "Renata Abreu",
+   "sexo": "F",
+   "uf": "SP",
+   "partido": "PODE",
+   "partidos": [
+    {
+     "sigla": "PTN",
+     "desde": "2015-02-01"
+    },
+    {
+     "sigla": "PODE",
+     "desde": "2017-05-19"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    55,
+    56,
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/178989",
+   "foto": "/fotos/parlamentares/camara-178989.jpg",
+   "indicacaoDe": null
+  },
+  "MARIA ROSAS": {
+   "casa": "camara",
+   "id": 204540,
+   "nome": "Maria Rosas",
+   "sexo": "F",
+   "uf": "SP",
+   "partido": "REPUBLICANOS",
+   "partidos": [
+    {
+     "sigla": "PRB",
+     "desde": "2019-02-01"
+    },
+    {
+     "sigla": "REPUBLICANOS",
+     "desde": "2019-08-16"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    56,
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/204540",
+   "foto": "/fotos/parlamentares/camara-204540.jpg",
+   "indicacaoDe": null
+  },
   "KIKO CELEGUIM": {
    "casa": "camara",
    "id": 162067,
@@ -324,27 +367,6 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/162067",
    "foto": "/fotos/parlamentares/camara-162067.jpg",
-   "indicacaoDe": null
-  },
-  "FABIO TERUEL": {
-   "casa": "camara",
-   "id": 220653,
-   "nome": "Fábio Teruel",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "MDB",
-   "partidos": [
-    {
-     "sigla": "MDB",
-     "desde": "2023-02-01"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/220653",
-   "foto": "/fotos/parlamentares/camara-220653.jpg",
    "indicacaoDe": null
   },
   "NILTO TATTO": {
@@ -417,28 +439,6 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/141456",
    "foto": "/fotos/parlamentares/camara-141456.jpg",
-   "indicacaoDe": null
-  },
-  "SAMIA BOMFIM": {
-   "casa": "camara",
-   "id": 204535,
-   "nome": "Sâmia Bomfim",
-   "sexo": "F",
-   "uf": "SP",
-   "partido": "PSOL",
-   "partidos": [
-    {
-     "sigla": "PSOL",
-     "desde": "2019-02-01"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    56,
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/204535",
-   "foto": "/fotos/parlamentares/camara-204535.jpg",
    "indicacaoDe": null
   },
   "VALMIR PRASCIDELLI": {
@@ -652,17 +652,71 @@
    "foto": "/fotos/parlamentares/senado-6008.jpg",
    "indicacaoDe": null
   },
-  "ALFREDINHO": {
+  "FELIPE BECARI": {
    "casa": "camara",
-   "id": 221148,
-   "nome": "Alfredinho",
+   "id": 220646,
+   "nome": "Felipe Becari",
    "sexo": "M",
    "uf": "SP",
-   "partido": "PT",
+   "partido": "PODE",
    "partidos": [
     {
-     "sigla": "PT",
-     "desde": "2023-01-01"
+     "sigla": "UNIÃO",
+     "desde": "2023-02-01"
+    },
+    {
+     "sigla": "PODE",
+     "desde": "2026-03-25"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/220646",
+   "foto": "/fotos/parlamentares/camara-220646.jpg",
+   "indicacaoDe": null
+  },
+  "RIBAMAR ANTONIO DA SILVA (EX-PARLAMENTAR RICARDO SILVA, NOS TERMOS ART. 78 LDO 2025 E DA MENSAGEM 95-CN, DE 06.11.25)": {
+   "casa": "camara",
+   "id": 175765,
+   "nome": "Ribamar Silva",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PODE",
+   "partidos": [
+    {
+     "sigla": "PSD",
+     "desde": "2024-12-18"
+    },
+    {
+     "sigla": "PODE",
+     "desde": "2026-04-29"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/175765",
+   "foto": "/fotos/parlamentares/camara-175765.jpg",
+   "indicacaoDe": "RICARDO SILVA"
+  },
+  "MARCOS PEREIRA": {
+   "casa": "camara",
+   "id": 204506,
+   "nome": "Marcos Pereira",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "REPUBLICANOS",
+   "partidos": [
+    {
+     "sigla": "PRB",
+     "desde": "2019-02-01"
+    },
+    {
+     "sigla": "REPUBLICANOS",
+     "desde": "2019-08-16"
     }
    ],
    "situacao": "Exercício",
@@ -670,8 +724,8 @@
     56,
     57
    ],
-   "perfil": "https://www.camara.leg.br/deputados/221148",
-   "foto": "/fotos/parlamentares/camara-221148.jpg",
+   "perfil": "https://www.camara.leg.br/deputados/204506",
+   "foto": "/fotos/parlamentares/camara-204506.jpg",
    "indicacaoDe": null
   },
   "ARNALDO JARDIM": {
@@ -703,71 +757,17 @@
    "foto": "/fotos/parlamentares/camara-141391.jpg",
    "indicacaoDe": null
   },
-  "RIBAMAR ANTONIO DA SILVA (EX-PARLAMENTAR RICARDO SILVA, NOS TERMOS ART. 78 LDO 2025 E DA MENSAGEM 95-CN, DE 06.11.25)": {
+  "ALFREDINHO": {
    "casa": "camara",
-   "id": 175765,
-   "nome": "Ribamar Silva",
+   "id": 221148,
+   "nome": "Alfredinho",
    "sexo": "M",
    "uf": "SP",
-   "partido": "PODE",
+   "partido": "PT",
    "partidos": [
     {
-     "sigla": "PSD",
-     "desde": "2024-12-18"
-    },
-    {
-     "sigla": "PODE",
-     "desde": "2026-04-29"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/175765",
-   "foto": "/fotos/parlamentares/camara-175765.jpg",
-   "indicacaoDe": "RICARDO SILVA"
-  },
-  "FELIPE BECARI": {
-   "casa": "camara",
-   "id": 220646,
-   "nome": "Felipe Becari",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PODE",
-   "partidos": [
-    {
-     "sigla": "UNIÃO",
-     "desde": "2023-02-01"
-    },
-    {
-     "sigla": "PODE",
-     "desde": "2026-03-25"
-    }
-   ],
-   "situacao": "Exercício",
-   "legislaturas": [
-    57
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/220646",
-   "foto": "/fotos/parlamentares/camara-220646.jpg",
-   "indicacaoDe": null
-  },
-  "MARCOS PEREIRA": {
-   "casa": "camara",
-   "id": 204506,
-   "nome": "Marcos Pereira",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "REPUBLICANOS",
-   "partidos": [
-    {
-     "sigla": "PRB",
-     "desde": "2019-02-01"
-    },
-    {
-     "sigla": "REPUBLICANOS",
-     "desde": "2019-08-16"
+     "sigla": "PT",
+     "desde": "2023-01-01"
     }
    ],
    "situacao": "Exercício",
@@ -775,8 +775,8 @@
     56,
     57
    ],
-   "perfil": "https://www.camara.leg.br/deputados/204506",
-   "foto": "/fotos/parlamentares/camara-204506.jpg",
+   "perfil": "https://www.camara.leg.br/deputados/221148",
+   "foto": "/fotos/parlamentares/camara-221148.jpg",
    "indicacaoDe": null
   },
   "CARLOS ZARATTINI": {
@@ -1021,6 +1021,28 @@
    "foto": "/fotos/parlamentares/camara-204546.jpg",
    "indicacaoDe": null
   },
+  "RUI FALCAO": {
+   "casa": "camara",
+   "id": 73604,
+   "nome": "Rui Falcão",
+   "sexo": "M",
+   "uf": "SP",
+   "partido": "PT",
+   "partidos": [
+    {
+     "sigla": "PT",
+     "desde": "2019-02-01"
+    }
+   ],
+   "situacao": "Exercício",
+   "legislaturas": [
+    56,
+    57
+   ],
+   "perfil": "https://www.camara.leg.br/deputados/73604",
+   "foto": "/fotos/parlamentares/camara-73604.jpg",
+   "indicacaoDe": null
+  },
   "ELI CORREA FILHO": {
    "casa": "camara",
    "id": 160532,
@@ -1048,26 +1070,28 @@
    "foto": "/fotos/parlamentares/camara-160532.jpg",
    "indicacaoDe": null
   },
-  "RUI FALCAO": {
+  "VANDERLEI MACRIS": {
    "casa": "camara",
-   "id": 73604,
-   "nome": "Rui Falcão",
+   "id": 141553,
+   "nome": "Vanderlei Macris",
    "sexo": "M",
    "uf": "SP",
-   "partido": "PT",
+   "partido": "PSDB",
    "partidos": [
     {
-     "sigla": "PT",
-     "desde": "2019-02-01"
+     "sigla": "PSDB",
+     "desde": "2007-02-01"
     }
    ],
-   "situacao": "Exercício",
+   "situacao": "Fim de Mandato",
    "legislaturas": [
-    56,
-    57
+    53,
+    54,
+    55,
+    56
    ],
-   "perfil": "https://www.camara.leg.br/deputados/73604",
-   "foto": "/fotos/parlamentares/camara-73604.jpg",
+   "perfil": "https://www.camara.leg.br/deputados/141553",
+   "foto": "/fotos/parlamentares/camara-141553.jpg",
    "indicacaoDe": null
   },
   "ANTONIO BULHOES": {
@@ -1095,30 +1119,6 @@
    ],
    "perfil": "https://www.camara.leg.br/deputados/141383",
    "foto": "/fotos/parlamentares/camara-141383.jpg",
-   "indicacaoDe": null
-  },
-  "VANDERLEI MACRIS": {
-   "casa": "camara",
-   "id": 141553,
-   "nome": "Vanderlei Macris",
-   "sexo": "M",
-   "uf": "SP",
-   "partido": "PSDB",
-   "partidos": [
-    {
-     "sigla": "PSDB",
-     "desde": "2007-02-01"
-    }
-   ],
-   "situacao": "Fim de Mandato",
-   "legislaturas": [
-    53,
-    54,
-    55,
-    56
-   ],
-   "perfil": "https://www.camara.leg.br/deputados/141553",
-   "foto": "/fotos/parlamentares/camara-141553.jpg",
    "indicacaoDe": null
   },
   "PAULO TEIXEIRA": {

@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-01T20:39:29.571Z",
+ "geradoEm": "2026-12-05T19:08:35.517Z",
  "periodo": {
   "inicio": "2025-02-06",
   "fim": "2026-11-12"
@@ -43965,7 +43965,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:21:11.492Z",
+     "coletadoEm": "2026-12-05T17:44:35.789Z",
      "mandato": false,
      "cidades": [
       {
@@ -44431,7 +44431,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:22:11.190Z",
+     "coletadoEm": "2026-12-05T17:45:32.300Z",
      "mandato": false,
      "cidades": [
       {
@@ -44897,7 +44897,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:23:12.129Z",
+     "coletadoEm": "2026-12-05T17:46:30.458Z",
      "mandato": false,
      "cidades": [
       {
@@ -45363,7 +45363,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:24:12.951Z",
+     "coletadoEm": "2026-12-05T17:47:26.583Z",
      "mandato": false,
      "cidades": [
       {
@@ -45829,7 +45829,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:25:09.882Z",
+     "coletadoEm": "2026-12-05T17:48:18.449Z",
      "mandato": false,
      "cidades": [
       {
@@ -46303,7 +46303,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:26:03.528Z",
+     "coletadoEm": "2026-12-05T17:49:10.424Z",
      "mandato": false,
      "cidades": [
       {
@@ -46769,7 +46769,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:26:57.900Z",
+     "coletadoEm": "2026-12-05T17:50:01.964Z",
      "mandato": false,
      "cidades": [
       {
@@ -47275,7 +47275,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:27:52.128Z",
+     "coletadoEm": "2026-12-05T17:51:16.197Z",
      "mandato": false,
      "cidades": [
       {
@@ -47781,7 +47781,7 @@
      "completo": true,
      "rreoPeriodo": 6,
      "rgfPeriodo": 3,
-     "coletadoEm": "2026-12-01T17:28:39.603Z",
+     "coletadoEm": "2026-12-05T17:52:05.069Z",
      "mandato": true,
      "cidades": [
       {
@@ -48287,7 +48287,7 @@
      "completo": false,
      "rreoPeriodo": 5,
      "rgfPeriodo": 2,
-     "coletadoEm": "2026-12-01T17:29:37.052Z",
+     "coletadoEm": "2026-12-05T17:52:58.860Z",
      "mandato": true,
      "cidades": [
       {
@@ -52436,7 +52436,7 @@
   "despesas": {
    "fonte": "TCE-SP, Portal da Transparência Municipal (dados do sistema AUDESP)",
    "url": "https://transparencia.tce.sp.gov.br/",
-   "coletadoEm": "2026-12-01",
+   "coletadoEm": "2026-12-05",
    "anos": {
     "2017": {
      "pago": 41002832.78,

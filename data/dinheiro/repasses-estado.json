@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-01",
+ "coletadoEm": "2026-12-05",
  "fonte": "Secretaria da Fazenda de SP, Repasse de Tributos a Municípios",
  "url": "https://www.fazenda.sp.gov.br/RepasseConsulta/Consulta/repasse.aspx",
  "nota": "ICMS sem os 20% retidos para o FUNDEB; IPVA bruto.",
@@ -664,9 +664,9 @@
     "compensacao": 162120.9
    },
    "2026-12": {
-    "icmsLiquido": 23728561.25,
+    "icmsLiquido": 35333654.24,
     "ipva": 0,
-    "ipiExportacao": 0,
+    "ipiExportacao": 85451.65,
     "compensacao": 209925.73
    }
   }
